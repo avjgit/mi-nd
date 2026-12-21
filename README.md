@@ -1,10 +1,18 @@
 # Pulciņi Rīgā
 
-Latviešu valodas MVP lietotne interešu izglītības pulciņu meklēšanai. Lietotne izveidota ar React, ASP.NET Core un Entity Framework Core.
+Lietotne interešu izglītības pulciņu meklēšanai. Lietotne izveidota ar React, ASP.NET Core un Entity Framework Core.
 
 ## Izstrāde
 
-1. Palaidiet API:
+Visual Studio:
+
+1. Atveriet `Pulcini.slnx`.
+2. Izvēlieties `Pulcini.Api` kā palaižamo projektu.
+3. Nospiediet `F5`.
+
+Datubāze tiek izveidota automātiski SQL Server LocalDB instancē `MSSQLLocalDB`.
+
+1. Palaidiet API ar komandrindu:
 
 ```powershell
 cd Pulcini.Api
@@ -31,7 +39,7 @@ Tīmekļa lietotne: `http://localhost:5173`
 - Pulciņa detalizēts skats
 - Pulciņu pievienošana, rediģēšana un deaktivizēšana
 - Nodarbību grafika pārvaldība
-- SQLite datu glabāšana lokālajā izstrādes vidē
+- SQL Server LocalDB datu glabāšana lokālajā izstrādes vidē
 - Sākotnējie dati no RJTC pulciņu saraksta Bauskas ielā 88
 
-Datubāzes fails: `Pulcini.Api/pulcini.db`.
+Lokālā datubāze: `PulciniRiga` ar SQL Server LocalDB instanci `MSSQLLocalDB`.

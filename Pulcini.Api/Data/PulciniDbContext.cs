@@ -13,6 +13,7 @@ public class PulciniDbContext(DbContextOptions<PulciniDbContext> options) : DbCo
     {
         modelBuilder.Entity<Category>().HasIndex(x => x.Name).IsUnique();
         modelBuilder.Entity<Institution>().HasIndex(x => x.Name).IsUnique();
+        modelBuilder.Entity<Activity>().Property(x => x.Price).HasColumnType("decimal(10,2)");
 
         modelBuilder.Entity<Activity>()
             .HasOne(x => x.Category)

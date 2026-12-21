@@ -8,7 +8,8 @@ builder.Services.AddEndpointsApiExplorer();
 builder.Services.AddSwaggerGen();
 
 builder.Services.AddDbContext<PulciniDbContext>(options =>
-    options.UseSqlite(builder.Configuration.GetConnectionString("PulciniDatabase") ?? "Data Source=pulcini.db"));
+    options.UseSqlServer(builder.Configuration.GetConnectionString("PulciniDatabase") ??
+        "Server=(localdb)\\mssqllocaldb;Database=PulciniRiga;Trusted_Connection=True;TrustServerCertificate=True"));
 
 builder.Services.AddCors(options =>
 {
