@@ -22,11 +22,11 @@ dotnet run --launch-profile http
 API: `http://localhost:5257`  
 Swagger: `http://localhost:5257/swagger`
 
-2. Palaidiet tīmekļa lietotni:
+2. Palaidiet tīmekļa lietotni PowerShell terminālī:
 
 ```powershell
 cd Pulcini.Web
-npm run dev
+npm.cmd run dev
 ```
 
 Tīmekļa lietotne: `http://localhost:5173`

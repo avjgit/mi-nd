@@ -1,6 +1,9 @@
 @Pulcini.Api_HostAddress = http://localhost:5257
 
-GET {{Pulcini.Api_HostAddress}}/weatherforecast/
+GET {{Pulcini.Api_HostAddress}}/api/activities?page=1&pageSize=12
 Accept: application/json
 
 ###
+
+GET {{Pulcini.Api_HostAddress}}/api/activities/categories
+Accept: application/json
