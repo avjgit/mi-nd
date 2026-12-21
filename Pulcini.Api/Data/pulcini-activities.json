@@ -1,0 +1,3863 @@
+{
+  "source": "https://www.rjtc.lv/wp-content/uploads/2026/12/Bauskas-iela-1.12.2026.pdf",
+  "institution": "Rīgas Jauniešu tehniskais centrs",
+  "address": "Bauskas iela 88, Rīga",
+  "verifiedAt": "2026-12-01",
+  "activityCount": 133,
+  "activities": [
+    {
+      "name": "Lidmodelisms",
+      "group": "1.1.gr.",
+      "category": "Engineering and technology",
+      "institution": "Rīgas Jauniešu tehniskais centrs",
+      "teacher": "Viktors Rošonoks",
+      "address": "Bauskas iela 88, Rīga",
+      "room": "121.kab.",
+      "minimumAge": 7,
+      "maximumAge": 25,
+      "price": null,
+      "pricePeriod": null,
+      "schedules": [
+        {
+          "weekday": "Trešdiena",
+          "startTime": "15:00",
+          "endTime": "16:25"
+        },
+        {
+          "weekday": "Sestdiena",
+          "startTime": "11:00",
+          "endTime": "12:25"
+        }
+      ],
+      "contact": [
+        "vrosonoks@edu.riga.lv"
+      ],
+      "sourceUrl": "https://www.rjtc.lv/wp-content/uploads/2026/12/Bauskas-iela-1.12.2026.pdf",
+      "verifiedAt": "2026-12-01",
+      "active": true
+    },
+    {
+      "name": "Lidmodelisms",
+      "group": "2.1.gr.",
+      "category": "Engineering and technology",
+      "institution": "Rīgas Jauniešu tehniskais centrs",
+      "teacher": "Viktors Rošonoks",
+      "address": "Bauskas iela 88, Rīga",
+      "room": "121.kab.",
+      "minimumAge": 7,
+      "maximumAge": 25,
+      "price": null,
+      "pricePeriod": null,
+      "schedules": [
+        {
+          "weekday": "Otrdiena",
+          "startTime": "15:00",
+          "endTime": "16:25"
+        },
+        {
+          "weekday": "Ceturtdiena",
+          "startTime": "15:00",
+          "endTime": "16:25"
+        },
+        {
+          "weekday": "Sestdiena",
+          "startTime": "12:30",
+          "endTime": "13:55"
+        }
+      ],
+      "contact": [],
+      "sourceUrl": "https://www.rjtc.lv/wp-content/uploads/2026/12/Bauskas-iela-1.12.2026.pdf",
+      "verifiedAt": "2026-12-01",
+      "active": true
+    },
+    {
+      "name": "Lidmodelisms",
+      "group": "3.1.gr.",
+      "category": "Engineering and technology",
+      "institution": "Rīgas Jauniešu tehniskais centrs",
+      "teacher": "Viktors Rošonoks",
+      "address": "Bauskas iela 88, Rīga",
+      "room": "121.kab.",
+      "minimumAge": 7,
+      "maximumAge": 25,
+      "price": null,
+      "pricePeriod": null,
+      "schedules": [
+        {
+          "weekday": "Otrdiena",
+          "startTime": "16:30",
+          "endTime": "17:55"
+        },
+        {
+          "weekday": "Piektdiena",
+          "startTime": "17:15",
+          "endTime": "18:40"
+        }
+      ],
+      "contact": [],
+      "sourceUrl": "https://www.rjtc.lv/wp-content/uploads/2026/12/Bauskas-iela-1.12.2026.pdf",
+      "verifiedAt": "2026-12-01",
+      "active": true
+    },
+    {
+      "name": "Lidmodelisms",
+      "group": "4.1.gr.",
+      "category": "Engineering and technology",
+      "institution": "Rīgas Jauniešu tehniskais centrs",
+      "teacher": "Viktors Rošonoks",
+      "address": "Bauskas iela 88, Rīga",
+      "room": "121.kab.",
+      "minimumAge": 7,
+      "maximumAge": 25,
+      "price": null,
+      "pricePeriod": null,
+      "schedules": [
+        {
+          "weekday": "Trešdiena",
+          "startTime": "16:30",
+          "endTime": "17:55"
+        },
+        {
+          "weekday": "Ceturtdiena",
+          "startTime": "16:30",
+          "endTime": "17:55"
+        },
+        {
+          "weekday": "Sestdiena",
+          "startTime": "16:15",
+          "endTime": "17:40"
+        }
+      ],
+      "contact": [],
+      "sourceUrl": "https://www.rjtc.lv/wp-content/uploads/2026/12/Bauskas-iela-1.12.2026.pdf",
+      "verifiedAt": "2026-12-01",
+      "active": true
+    },
+    {
+      "name": "Raķešmodelisms",
+      "group": "1.1.gr.",
+      "category": "Engineering and technology",
+      "institution": "Rīgas Jauniešu tehniskais centrs",
+      "teacher": "Viktors Rošonoks",
+      "address": "Bauskas iela 88, Rīga",
+      "room": "121.kab.",
+      "minimumAge": 7,
+      "maximumAge": 25,
+      "price": null,
+      "pricePeriod": null,
+      "schedules": [
+        {
+          "weekday": "Piektdiena",
+          "startTime": "15:00",
+          "endTime": "17:00"
+        }
+      ],
+      "contact": [],
+      "sourceUrl": "https://www.rjtc.lv/wp-content/uploads/2026/12/Bauskas-iela-1.12.2026.pdf",
+      "verifiedAt": "2026-12-01",
+      "active": true
+    },
+    {
+      "name": "Raķešmodelisms",
+      "group": "2.1.gr.",
+      "category": "Engineering and technology",
+      "institution": "Rīgas Jauniešu tehniskais centrs",
+      "teacher": "Viktors Rošonoks",
+      "address": "Bauskas iela 88, Rīga",
+      "room": "121.kab.",
+      "minimumAge": 7,
+      "maximumAge": 25,
+      "price": null,
+      "pricePeriod": null,
+      "schedules": [
+        {
+          "weekday": "Sestdiena",
+          "startTime": "14:00",
+          "endTime": "16:10"
+        }
+      ],
+      "contact": [],
+      "sourceUrl": "https://www.rjtc.lv/wp-content/uploads/2026/12/Bauskas-iela-1.12.2026.pdf",
+      "verifiedAt": "2026-12-01",
+      "active": true
+    },
+    {
+      "name": "Lidmodelisms",
+      "group": "1.1.gr.",
+      "category": "Engineering and technology",
+      "institution": "Rīgas Jauniešu tehniskais centrs",
+      "teacher": "Sergejs Timofejevs",
+      "address": "Bauskas iela 88, Rīga",
+      "room": "301.kab.",
+      "minimumAge": 8,
+      "maximumAge": 25,
+      "price": null,
+      "pricePeriod": null,
+      "schedules": [
+        {
+          "weekday": "Ceturtdiena",
+          "startTime": "15:00",
+          "endTime": "16:20"
+        },
+        {
+          "weekday": "Piektdiena",
+          "startTime": "15:00",
+          "endTime": "16:20"
+        }
+      ],
+      "contact": [
+        "29338820"
+      ],
+      "sourceUrl": "https://www.rjtc.lv/wp-content/uploads/2026/12/Bauskas-iela-1.12.2026.pdf",
+      "verifiedAt": "2026-12-01",
+      "active": true
+    },
+    {
+      "name": "Lidmodelisms",
+      "group": "2.1.gr.",
+      "category": "Engineering and technology",
+      "institution": "Rīgas Jauniešu tehniskais centrs",
+      "teacher": "Sergejs Timofejevs",
+      "address": "Bauskas iela 88, Rīga",
+      "room": "301.kab.",
+      "minimumAge": 8,
+      "maximumAge": 25,
+      "price": null,
+      "pricePeriod": null,
+      "schedules": [
+        {
+          "weekday": "Ceturtdiena",
+          "startTime": "16:30",
+          "endTime": "17:50"
+        },
+        {
+          "weekday": "Piektdiena",
+          "startTime": "16:30",
+          "endTime": "17:50"
+        }
+      ],
+      "contact": [],
+      "sourceUrl": "https://www.rjtc.lv/wp-content/uploads/2026/12/Bauskas-iela-1.12.2026.pdf",
+      "verifiedAt": "2026-12-01",
+      "active": true
+    },
+    {
+      "name": "Lidmodelisms",
+      "group": "3.1.gr.",
+      "category": "Engineering and technology",
+      "institution": "Rīgas Jauniešu tehniskais centrs",
+      "teacher": "Sergejs Timofejevs",
+      "address": "Bauskas iela 88, Rīga",
+      "room": "301.kab.",
+      "minimumAge": 8,
+      "maximumAge": 25,
+      "price": null,
+      "pricePeriod": null,
+      "schedules": [
+        {
+          "weekday": "Ceturtdiena",
+          "startTime": "18:00",
+          "endTime": "19:20"
+        },
+        {
+          "weekday": "Piektdiena",
+          "startTime": "18:00",
+          "endTime": "19:20"
+        }
+      ],
+      "contact": [],
+      "sourceUrl": "https://www.rjtc.lv/wp-content/uploads/2026/12/Bauskas-iela-1.12.2026.pdf",
+      "verifiedAt": "2026-12-01",
+      "active": true
+    },
+    {
+      "name": "Kuģu modelisms",
+      "group": "1.1.gr.",
+      "category": "Engineering and technology",
+      "institution": "Rīgas Jauniešu tehniskais centrs",
+      "teacher": "Zigurds Millers",
+      "address": "Bauskas iela 88, Rīga",
+      "room": "302.kab.",
+      "minimumAge": 7,
+      "maximumAge": 25,
+      "price": null,
+      "pricePeriod": null,
+      "schedules": [
+        {
+          "weekday": "Otrdiena",
+          "startTime": "16:30",
+          "endTime": "17:50"
+        },
+        {
+          "weekday": "Trešdiena",
+          "startTime": "16:30",
+          "endTime": "17:50"
+        }
+      ],
+      "contact": [
+        "26301089"
+      ],
+      "sourceUrl": "https://www.rjtc.lv/wp-content/uploads/2026/12/Bauskas-iela-1.12.2026.pdf",
+      "verifiedAt": "2026-12-01",
+      "active": true
+    },
+    {
+      "name": "Kuģu modelisms",
+      "group": "2.1.gr.",
+      "category": "Engineering and technology",
+      "institution": "Rīgas Jauniešu tehniskais centrs",
+      "teacher": "Zigurds Millers",
+      "address": "Bauskas iela 88, Rīga",
+      "room": "302.kab.",
+      "minimumAge": 7,
+      "maximumAge": 25,
+      "price": null,
+      "pricePeriod": null,
+      "schedules": [
+        {
+          "weekday": "Otrdiena",
+          "startTime": "18:00",
+          "endTime": "20:05"
+        },
+        {
+          "weekday": "Trešdiena",
+          "startTime": "18:00",
+          "endTime": "18:40"
+        },
+        {
+          "weekday": "Ceturtdiena",
+          "startTime": "18:40",
+          "endTime": "20:05"
+        }
+      ],
+      "contact": [],
+      "sourceUrl": "https://www.rjtc.lv/wp-content/uploads/2026/12/Bauskas-iela-1.12.2026.pdf",
+      "verifiedAt": "2026-12-01",
+      "active": true
+    },
+    {
+      "name": "Kuģu modelisms",
+      "group": "2.2.gr.",
+      "category": "Engineering and technology",
+      "institution": "Rīgas Jauniešu tehniskais centrs",
+      "teacher": "Zigurds Millers",
+      "address": "Bauskas iela 88, Rīga",
+      "room": "302.kab.",
+      "minimumAge": 7,
+      "maximumAge": 25,
+      "price": null,
+      "pricePeriod": null,
+      "schedules": [
+        {
+          "weekday": "Trešdiena",
+          "startTime": "18:45",
+          "endTime": "20:45"
+        },
+        {
+          "weekday": "Ceturtdiena",
+          "startTime": "16:30",
+          "endTime": "18:35"
+        }
+      ],
+      "contact": [],
+      "sourceUrl": "https://www.rjtc.lv/wp-content/uploads/2026/12/Bauskas-iela-1.12.2026.pdf",
+      "verifiedAt": "2026-12-01",
+      "active": true
+    },
+    {
+      "name": "Trases auto modelisms",
+      "group": "1.1.gr.",
+      "category": "Engineering and technology",
+      "institution": "Rīgas Jauniešu tehniskais centrs",
+      "teacher": "Agris Kiršteins",
+      "address": "Bauskas iela 88, Rīga",
+      "room": "311.kab.",
+      "minimumAge": 7,
+      "maximumAge": 25,
+      "price": null,
+      "pricePeriod": null,
+      "schedules": [
+        {
+          "weekday": "Otrdiena",
+          "startTime": "15:30",
+          "endTime": "17:35"
+        }
+      ],
+      "contact": [
+        "hobijs@inbox.lv"
+      ],
+      "sourceUrl": "https://www.rjtc.lv/wp-content/uploads/2026/12/Bauskas-iela-1.12.2026.pdf",
+      "verifiedAt": "2026-12-01",
+      "active": true
+    },
+    {
+      "name": "Trases auto modelisms",
+      "group": "2.1.gr.",
+      "category": "Engineering and technology",
+      "institution": "Rīgas Jauniešu tehniskais centrs",
+      "teacher": "Agris Kiršteins",
+      "address": "Bauskas iela 88, Rīga",
+      "room": "311.kab.",
+      "minimumAge": 7,
+      "maximumAge": 25,
+      "price": null,
+      "pricePeriod": null,
+      "schedules": [
+        {
+          "weekday": "Otrdiena",
+          "startTime": "17:40",
+          "endTime": "19:40"
+        }
+      ],
+      "contact": [
+        "hobijs@inbox.lv"
+      ],
+      "sourceUrl": "https://www.rjtc.lv/wp-content/uploads/2026/12/Bauskas-iela-1.12.2026.pdf",
+      "verifiedAt": "2026-12-01",
+      "active": true
+    },
+    {
+      "name": "Koka inerces auto modelēšana",
+      "group": "1.1.gr.",
+      "category": "Engineering and technology",
+      "institution": "Rīgas Jauniešu tehniskais centrs",
+      "teacher": "Agris Kiršteins",
+      "address": "Bauskas iela 88, Rīga",
+      "room": "308.kab.",
+      "minimumAge": 7,
+      "maximumAge": 14,
+      "price": null,
+      "pricePeriod": null,
+      "schedules": [
+        {
+          "weekday": "Ceturtdiena",
+          "startTime": "15:30",
+          "endTime": "17:35"
+        }
+      ],
+      "contact": [
+        "hobijs@inbox.lv"
+      ],
+      "sourceUrl": "https://www.rjtc.lv/wp-content/uploads/2026/12/Bauskas-iela-1.12.2026.pdf",
+      "verifiedAt": "2026-12-01",
+      "active": true
+    },
+    {
+      "name": "Koka inerces auto modelēšana",
+      "group": "1.2.gr.",
+      "category": "Engineering and technology",
+      "institution": "Rīgas Jauniešu tehniskais centrs",
+      "teacher": "Agris Kiršteins",
+      "address": "Bauskas iela 88, Rīga",
+      "room": "308.kab.",
+      "minimumAge": 7,
+      "maximumAge": 14,
+      "price": null,
+      "pricePeriod": null,
+      "schedules": [
+        {
+          "weekday": "Ceturtdiena",
+          "startTime": "17:40",
+          "endTime": "19:40"
+        }
+      ],
+      "contact": [
+        "hobijs@inbox.lv"
+      ],
+      "sourceUrl": "https://www.rjtc.lv/wp-content/uploads/2026/12/Bauskas-iela-1.12.2026.pdf",
+      "verifiedAt": "2026-12-01",
+      "active": true
+    },
+    {
+      "name": "Radio vadāmo auto modelisms",
+      "group": "2.1.gr.",
+      "category": "Engineering and technology",
+      "institution": "Rīgas Jauniešu tehniskais centrs",
+      "teacher": "Ēvalds Butāns",
+      "address": "Bauskas iela 88, Rīga",
+      "room": "310.kab.",
+      "minimumAge": 7,
+      "maximumAge": 25,
+      "price": null,
+      "pricePeriod": null,
+      "schedules": [
+        {
+          "weekday": "Trešdiena",
+          "startTime": "15:00",
+          "endTime": "18:30"
+        }
+      ],
+      "contact": [],
+      "sourceUrl": "https://www.rjtc.lv/wp-content/uploads/2026/12/Bauskas-iela-1.12.2026.pdf",
+      "verifiedAt": "2026-12-01",
+      "active": true
+    },
+    {
+      "name": "Robotika",
+      "group": "1.1.gr.",
+      "category": "Robotics and programming",
+      "institution": "Rīgas Jauniešu tehniskais centrs",
+      "teacher": "Darjus Dargis",
+      "address": "Bauskas iela 88, Rīga",
+      "room": "405. kab.",
+      "minimumAge": 9,
+      "maximumAge": 25,
+      "price": null,
+      "pricePeriod": null,
+      "schedules": [
+        {
+          "weekday": "Trešdiena",
+          "startTime": "15:00",
+          "endTime": "17:10"
+        },
+        {
+          "weekday": "Ceturtdiena",
+          "startTime": "18:00",
+          "endTime": "18:40"
+        }
+      ],
+      "contact": [
+        "ddargis@edu.riga.lv",
+        "T. 29744404"
+      ],
+      "sourceUrl": "https://www.rjtc.lv/wp-content/uploads/2026/12/Bauskas-iela-1.12.2026.pdf",
+      "verifiedAt": "2026-12-01",
+      "active": true
+    },
+    {
+      "name": "Robotika",
+      "group": "2.1.gr.",
+      "category": "Robotics and programming",
+      "institution": "Rīgas Jauniešu tehniskais centrs",
+      "teacher": "Darjus Dargis",
+      "address": "Bauskas iela 88, Rīga",
+      "room": "405. kab.",
+      "minimumAge": 9,
+      "maximumAge": 25,
+      "price": null,
+      "pricePeriod": null,
+      "schedules": [
+        {
+          "weekday": "Trešdiena",
+          "startTime": "17:15",
+          "endTime": "19:20"
+        },
+        {
+          "weekday": "Ceturtdiena",
+          "startTime": "18:45",
+          "endTime": "19:25"
+        }
+      ],
+      "contact": [
+        "ddargis@edu.riga.lv",
+        "T. 29744404"
+      ],
+      "sourceUrl": "https://www.rjtc.lv/wp-content/uploads/2026/12/Bauskas-iela-1.12.2026.pdf",
+      "verifiedAt": "2026-12-01",
+      "active": true
+    },
+    {
+      "name": "Robotika",
+      "group": "1.1.gr.",
+      "category": "Robotics and programming",
+      "institution": "Rīgas Jauniešu tehniskais centrs",
+      "teacher": "Kristīne Mičule",
+      "address": "Bauskas iela 88, Rīga",
+      "room": "405. kab.",
+      "minimumAge": 8,
+      "maximumAge": 12,
+      "price": null,
+      "pricePeriod": null,
+      "schedules": [
+        {
+          "weekday": "Pirmdiena",
+          "startTime": "15:00",
+          "endTime": "17:00"
+        }
+      ],
+      "contact": [
+        "kmicule2@edu.riga.lv"
+      ],
+      "sourceUrl": "https://www.rjtc.lv/wp-content/uploads/2026/12/Bauskas-iela-1.12.2026.pdf",
+      "verifiedAt": "2026-12-01",
+      "active": true
+    },
+    {
+      "name": "Robotika",
+      "group": "1.2.gr.",
+      "category": "Robotics and programming",
+      "institution": "Rīgas Jauniešu tehniskais centrs",
+      "teacher": "Kristīne Mičule",
+      "address": "Bauskas iela 88, Rīga",
+      "room": "405. kab.",
+      "minimumAge": 10,
+      "maximumAge": 25,
+      "price": null,
+      "pricePeriod": null,
+      "schedules": [
+        {
+          "weekday": "Pirmdiena",
+          "startTime": "17:15",
+          "endTime": "19:15"
+        }
+      ],
+      "contact": [],
+      "sourceUrl": "https://www.rjtc.lv/wp-content/uploads/2026/12/Bauskas-iela-1.12.2026.pdf",
+      "verifiedAt": "2026-12-01",
+      "active": true
+    },
+    {
+      "name": "Inženierzinību, konstruēšanas, projektēšanas darbnīca",
+      "group": "1.1.gr.",
+      "category": "Engineering and technology",
+      "institution": "Rīgas Jauniešu tehniskais centrs",
+      "teacher": "Sergejs Timofejevs",
+      "address": "Bauskas iela 88, Rīga",
+      "room": "301.kab.",
+      "minimumAge": 7,
+      "maximumAge": 16,
+      "price": null,
+      "pricePeriod": null,
+      "schedules": [
+        {
+          "weekday": "Ceturtdiena",
+          "startTime": "19:30",
+          "endTime": "20:50"
+        },
+        {
+          "weekday": "Piektdiena",
+          "startTime": "19:30",
+          "endTime": "20:50"
+        }
+      ],
+      "contact": [],
+      "sourceUrl": "https://www.rjtc.lv/wp-content/uploads/2026/12/Bauskas-iela-1.12.2026.pdf",
+      "verifiedAt": "2026-12-01",
+      "active": true
+    },
+    {
+      "name": "Lego Robotika",
+      "group": "2.1.gr.",
+      "category": "Robotics and programming",
+      "institution": "Rīgas Jauniešu tehniskais centrs",
+      "teacher": "Viktorija Pavlova",
+      "address": "Bauskas iela 88, Rīga",
+      "room": "408.kab.",
+      "minimumAge": 7,
+      "maximumAge": 9,
+      "price": null,
+      "pricePeriod": null,
+      "schedules": [
+        {
+          "weekday": "Trešdiena",
+          "startTime": "16:00",
+          "endTime": "18:10"
+        },
+        {
+          "weekday": "Piektdiena",
+          "startTime": "16:00",
+          "endTime": "18:10"
+        }
+      ],
+      "contact": [
+        "vpavlova15@edu.riga.lv"
+      ],
+      "sourceUrl": "https://www.rjtc.lv/wp-content/uploads/2026/12/Bauskas-iela-1.12.2026.pdf",
+      "verifiedAt": "2026-12-01",
+      "active": true
+    },
+    {
+      "name": "Lego Robotika",
+      "group": "1.1.gr.",
+      "category": "Robotics and programming",
+      "institution": "Rīgas Jauniešu tehniskais centrs",
+      "teacher": "Viktorija Pavlova",
+      "address": "Bauskas iela 88, Rīga",
+      "room": "408.kab.",
+      "minimumAge": 6,
+      "maximumAge": 7,
+      "price": null,
+      "pricePeriod": null,
+      "schedules": [
+        {
+          "weekday": "Trešdiena",
+          "startTime": "18:20",
+          "endTime": "20:30"
+        }
+      ],
+      "contact": [],
+      "sourceUrl": "https://www.rjtc.lv/wp-content/uploads/2026/12/Bauskas-iela-1.12.2026.pdf",
+      "verifiedAt": "2026-12-01",
+      "active": true
+    },
+    {
+      "name": "Lego Robotika",
+      "group": "1.2.gr.",
+      "category": "Robotics and programming",
+      "institution": "Rīgas Jauniešu tehniskais centrs",
+      "teacher": "Viktorija Pavlova",
+      "address": "Bauskas iela 88, Rīga",
+      "room": "408.kab.",
+      "minimumAge": 6,
+      "maximumAge": 7,
+      "price": null,
+      "pricePeriod": null,
+      "schedules": [
+        {
+          "weekday": "Piektdiena",
+          "startTime": "18:20",
+          "endTime": "20:30"
+        }
+      ],
+      "contact": [],
+      "sourceUrl": "https://www.rjtc.lv/wp-content/uploads/2026/12/Bauskas-iela-1.12.2026.pdf",
+      "verifiedAt": "2026-12-01",
+      "active": true
+    },
+    {
+      "name": "Lego",
+      "group": "1.1.gr.",
+      "category": "Robotics and programming",
+      "institution": "Rīgas Jauniešu tehniskais centrs",
+      "teacher": "Vizma Virse",
+      "address": "Bauskas iela 88, Rīga",
+      "room": "207.kab.",
+      "minimumAge": 3,
+      "maximumAge": 6,
+      "price": null,
+      "pricePeriod": null,
+      "schedules": [
+        {
+          "weekday": "Pirmdiena",
+          "startTime": "18:10",
+          "endTime": "19:10"
+        },
+        {
+          "weekday": "Ceturtdiena",
+          "startTime": "18:10",
+          "endTime": "19:10"
+        }
+      ],
+      "contact": [
+        "29127852",
+        "vvirse@edu.riga.lv"
+      ],
+      "sourceUrl": "https://www.rjtc.lv/wp-content/uploads/2026/12/Bauskas-iela-1.12.2026.pdf",
+      "verifiedAt": "2026-12-01",
+      "active": true
+    },
+    {
+      "name": "Lego",
+      "group": "1.2.gr.",
+      "category": "Robotics and programming",
+      "institution": "Rīgas Jauniešu tehniskais centrs",
+      "teacher": "Vizma Virse",
+      "address": "Bauskas iela 88, Rīga",
+      "room": "207.kab.",
+      "minimumAge": 4,
+      "maximumAge": 8,
+      "price": null,
+      "pricePeriod": null,
+      "schedules": [
+        {
+          "weekday": "Otrdiena",
+          "startTime": "17:50",
+          "endTime": "19:10"
+        },
+        {
+          "weekday": "Ceturtdiena",
+          "startTime": "16:20",
+          "endTime": "17:40"
+        }
+      ],
+      "contact": [
+        "29127852",
+        "vvirse@edu.riga.lv"
+      ],
+      "sourceUrl": "https://www.rjtc.lv/wp-content/uploads/2026/12/Bauskas-iela-1.12.2026.pdf",
+      "verifiedAt": "2026-12-01",
+      "active": true
+    },
+    {
+      "name": "Lego",
+      "group": "2.1.gr.",
+      "category": "Robotics and programming",
+      "institution": "Rīgas Jauniešu tehniskais centrs",
+      "teacher": "Vizma Virse",
+      "address": "Bauskas iela 88, Rīga",
+      "room": "207.kab.",
+      "minimumAge": 6,
+      "maximumAge": 12,
+      "price": null,
+      "pricePeriod": null,
+      "schedules": [
+        {
+          "weekday": "Pirmdiena",
+          "startTime": "16:20",
+          "endTime": "17:40"
+        },
+        {
+          "weekday": "Otrdiena",
+          "startTime": "16:20",
+          "endTime": "17:40"
+        }
+      ],
+      "contact": [
+        "29127852",
+        "vvirse@edu.riga.lv"
+      ],
+      "sourceUrl": "https://www.rjtc.lv/wp-content/uploads/2026/12/Bauskas-iela-1.12.2026.pdf",
+      "verifiedAt": "2026-12-01",
+      "active": true
+    },
+    {
+      "name": "Lego",
+      "group": "1.1.gr.",
+      "category": "Robotics and programming",
+      "institution": "Rīgas Jauniešu tehniskais centrs",
+      "teacher": "Dina Maksimenko",
+      "address": "Bauskas iela 88, Rīga",
+      "room": "209.kab.",
+      "minimumAge": 3,
+      "maximumAge": 6,
+      "price": null,
+      "pricePeriod": null,
+      "schedules": [
+        {
+          "weekday": "Trešdiena",
+          "startTime": "18:00",
+          "endTime": "19:00"
+        },
+        {
+          "weekday": "Sestdiena",
+          "startTime": "10:00",
+          "endTime": "11:00"
+        }
+      ],
+      "contact": [
+        "dinauu@inbox.lv"
+      ],
+      "sourceUrl": "https://www.rjtc.lv/wp-content/uploads/2026/12/Bauskas-iela-1.12.2026.pdf",
+      "verifiedAt": "2026-12-01",
+      "active": true
+    },
+    {
+      "name": "Lego",
+      "group": "1.2.gr.",
+      "category": "Robotics and programming",
+      "institution": "Rīgas Jauniešu tehniskais centrs",
+      "teacher": "Dina Maksimenko",
+      "address": "Bauskas iela 88, Rīga",
+      "room": "209.kab.",
+      "minimumAge": 7,
+      "maximumAge": 12,
+      "price": null,
+      "pricePeriod": null,
+      "schedules": [
+        {
+          "weekday": "Trešdiena",
+          "startTime": "16:30",
+          "endTime": "17:50"
+        },
+        {
+          "weekday": "Sestdiena",
+          "startTime": "13:30",
+          "endTime": "14:50"
+        }
+      ],
+      "contact": [
+        "dinauu@inbox.lv"
+      ],
+      "sourceUrl": "https://www.rjtc.lv/wp-content/uploads/2026/12/Bauskas-iela-1.12.2026.pdf",
+      "verifiedAt": "2026-12-01",
+      "active": true
+    },
+    {
+      "name": "Mazo inženieru skola",
+      "group": "1.1.gr.",
+      "category": "Engineering and technology",
+      "institution": "Rīgas Jauniešu tehniskais centrs",
+      "teacher": "Dina Maksimenko",
+      "address": "Bauskas iela 88, Rīga",
+      "room": "209.kab.",
+      "minimumAge": 4,
+      "maximumAge": 6,
+      "price": null,
+      "pricePeriod": null,
+      "schedules": [
+        {
+          "weekday": "Pirmdiena",
+          "startTime": "17:00",
+          "endTime": "18:00"
+        },
+        {
+          "weekday": "Sestdiena",
+          "startTime": "11:10",
+          "endTime": "12:10"
+        }
+      ],
+      "contact": [
+        "dinauu@inbox.lv"
+      ],
+      "sourceUrl": "https://www.rjtc.lv/wp-content/uploads/2026/12/Bauskas-iela-1.12.2026.pdf",
+      "verifiedAt": "2026-12-01",
+      "active": true
+    },
+    {
+      "name": "Mazo inženieru skola",
+      "group": "1.2.gr.",
+      "category": "Engineering and technology",
+      "institution": "Rīgas Jauniešu tehniskais centrs",
+      "teacher": "Dina Maksimenko",
+      "address": "Bauskas iela 88, Rīga",
+      "room": "209.kab.",
+      "minimumAge": 4,
+      "maximumAge": 6,
+      "price": null,
+      "pricePeriod": null,
+      "schedules": [
+        {
+          "weekday": "Pirmdiena",
+          "startTime": "18:10",
+          "endTime": "19:10"
+        },
+        {
+          "weekday": "Sestdiena",
+          "startTime": "12:20",
+          "endTime": "13:20"
+        }
+      ],
+      "contact": [
+        "dinauu@inbox.lv"
+      ],
+      "sourceUrl": "https://www.rjtc.lv/wp-content/uploads/2026/12/Bauskas-iela-1.12.2026.pdf",
+      "verifiedAt": "2026-12-01",
+      "active": true
+    },
+    {
+      "name": "Mazo inženieru skola",
+      "group": "1.3.gr.",
+      "category": "Engineering and technology",
+      "institution": "Rīgas Jauniešu tehniskais centrs",
+      "teacher": "Dina Maksimenko",
+      "address": "Bauskas iela 88, Rīga",
+      "room": "209.kab.",
+      "minimumAge": 7,
+      "maximumAge": 8,
+      "price": null,
+      "pricePeriod": null,
+      "schedules": [
+        {
+          "weekday": "Pirmdiena",
+          "startTime": "15:30",
+          "endTime": "16:50"
+        },
+        {
+          "weekday": "Trešdiena",
+          "startTime": "15:00",
+          "endTime": "16:20"
+        }
+      ],
+      "contact": [
+        "dinauu@inbox.lv"
+      ],
+      "sourceUrl": "https://www.rjtc.lv/wp-content/uploads/2026/12/Bauskas-iela-1.12.2026.pdf",
+      "verifiedAt": "2026-12-01",
+      "active": true
+    },
+    {
+      "name": "NĀKOTNES PILSĒTA (Maker`s Red Box)",
+      "group": "1.1.gr.",
+      "category": "Other",
+      "institution": "Rīgas Jauniešu tehniskais centrs",
+      "teacher": "Filips Jānis Jēgermanis",
+      "address": "Bauskas iela 88, Rīga",
+      "room": "406.kab.",
+      "minimumAge": 7,
+      "maximumAge": 15,
+      "price": null,
+      "pricePeriod": null,
+      "schedules": [
+        {
+          "weekday": "Otrdiena",
+          "startTime": "17:30",
+          "endTime": "18:50"
+        },
+        {
+          "weekday": "Trešdiena",
+          "startTime": "17:30",
+          "endTime": "18:50"
+        }
+      ],
+      "contact": [
+        "filips.jegermanis@gmail.co"
+      ],
+      "sourceUrl": "https://www.rjtc.lv/wp-content/uploads/2026/12/Bauskas-iela-1.12.2026.pdf",
+      "verifiedAt": "2026-12-01",
+      "active": true
+    },
+    {
+      "name": "Tehniskā modelēšana un konstruēšana",
+      "group": "1.1.gr.",
+      "category": "Engineering and technology",
+      "institution": "Rīgas Jauniešu tehniskais centrs",
+      "teacher": "Jānis Rage- Raģis",
+      "address": "Bauskas iela 88, Rīga",
+      "room": "002.kab.",
+      "minimumAge": 7,
+      "maximumAge": 14,
+      "price": null,
+      "pricePeriod": null,
+      "schedules": [
+        {
+          "weekday": "Ceturtdiena",
+          "startTime": "15:00",
+          "endTime": "17:00"
+        }
+      ],
+      "contact": [
+        "jrage2@edu.riga.lv"
+      ],
+      "sourceUrl": "https://www.rjtc.lv/wp-content/uploads/2026/12/Bauskas-iela-1.12.2026.pdf",
+      "verifiedAt": "2026-12-01",
+      "active": true
+    },
+    {
+      "name": "Tehniskā modelēšana un konstruēšana",
+      "group": "2.1.gr.",
+      "category": "Engineering and technology",
+      "institution": "Rīgas Jauniešu tehniskais centrs",
+      "teacher": "Jānis Rage- Raģis",
+      "address": "Bauskas iela 88, Rīga",
+      "room": "002.kab.",
+      "minimumAge": 7,
+      "maximumAge": 14,
+      "price": null,
+      "pricePeriod": null,
+      "schedules": [
+        {
+          "weekday": "Ceturtdiena",
+          "startTime": "17:10",
+          "endTime": "19:15"
+        }
+      ],
+      "contact": [
+        "jrage2@edu.riga.lv"
+      ],
+      "sourceUrl": "https://www.rjtc.lv/wp-content/uploads/2026/12/Bauskas-iela-1.12.2026.pdf",
+      "verifiedAt": "2026-12-01",
+      "active": true
+    },
+    {
+      "name": "Droni",
+      "group": "1.1.gr.",
+      "category": "Robotics and programming",
+      "institution": "Rīgas Jauniešu tehniskais centrs",
+      "teacher": "Jānis Ankravs",
+      "address": "Bauskas iela 88, Rīga",
+      "room": "404.kab.",
+      "minimumAge": 10,
+      "maximumAge": 25,
+      "price": null,
+      "pricePeriod": null,
+      "schedules": [
+        {
+          "weekday": "Pirmdiena",
+          "startTime": "18:00",
+          "endTime": "20:05"
+        }
+      ],
+      "contact": [],
+      "sourceUrl": "https://www.rjtc.lv/wp-content/uploads/2026/12/Bauskas-iela-1.12.2026.pdf",
+      "verifiedAt": "2026-12-01",
+      "active": true
+    },
+    {
+      "name": "Droni",
+      "group": "1.2.gr.",
+      "category": "Robotics and programming",
+      "institution": "Rīgas Jauniešu tehniskais centrs",
+      "teacher": "Jānis Ankravs",
+      "address": "Bauskas iela 88, Rīga",
+      "room": "404.kab.",
+      "minimumAge": 10,
+      "maximumAge": 25,
+      "price": null,
+      "pricePeriod": null,
+      "schedules": [
+        {
+          "weekday": "Ceturtdiena",
+          "startTime": "18:00",
+          "endTime": "20:05"
+        }
+      ],
+      "contact": [],
+      "sourceUrl": "https://www.rjtc.lv/wp-content/uploads/2026/12/Bauskas-iela-1.12.2026.pdf",
+      "verifiedAt": "2026-12-01",
+      "active": true
+    },
+    {
+      "name": "Arduino",
+      "group": "1.1.gr.",
+      "category": "Robotics and programming",
+      "institution": "Rīgas Jauniešu tehniskais centrs",
+      "teacher": "Jurģis Jātnieks",
+      "address": "Bauskas iela 88, Rīga",
+      "room": "405. kab.",
+      "minimumAge": 10,
+      "maximumAge": 25,
+      "price": null,
+      "pricePeriod": null,
+      "schedules": [
+        {
+          "weekday": "Otrdiena",
+          "startTime": "16:00",
+          "endTime": "18:00"
+        }
+      ],
+      "contact": [],
+      "sourceUrl": "https://www.rjtc.lv/wp-content/uploads/2026/12/Bauskas-iela-1.12.2026.pdf",
+      "verifiedAt": "2026-12-01",
+      "active": true
+    },
+    {
+      "name": "Arduino",
+      "group": "1.2.gr.",
+      "category": "Robotics and programming",
+      "institution": "Rīgas Jauniešu tehniskais centrs",
+      "teacher": "Jurģis Jātnieks",
+      "address": "Bauskas iela 88, Rīga",
+      "room": "405. kab.",
+      "minimumAge": 10,
+      "maximumAge": 25,
+      "price": null,
+      "pricePeriod": null,
+      "schedules": [
+        {
+          "weekday": "Otrdiena",
+          "startTime": "18:15",
+          "endTime": "20:15"
+        }
+      ],
+      "contact": [],
+      "sourceUrl": "https://www.rjtc.lv/wp-content/uploads/2026/12/Bauskas-iela-1.12.2026.pdf",
+      "verifiedAt": "2026-12-01",
+      "active": true
+    },
+    {
+      "name": "Minikāri",
+      "group": "2.1.gr.",
+      "category": "Other",
+      "institution": "Rīgas Jauniešu tehniskais centrs",
+      "teacher": "Juris Majors",
+      "address": "Bauskas iela 88, Rīga",
+      "room": "101.kab.",
+      "minimumAge": 7,
+      "maximumAge": 18,
+      "price": null,
+      "pricePeriod": null,
+      "schedules": [
+        {
+          "weekday": "Pirmdiena",
+          "startTime": "15:00",
+          "endTime": "16:20"
+        },
+        {
+          "weekday": "Ceturtdiena",
+          "startTime": "15:00",
+          "endTime": "16:20"
+        }
+      ],
+      "contact": [],
+      "sourceUrl": "https://www.rjtc.lv/wp-content/uploads/2026/12/Bauskas-iela-1.12.2026.pdf",
+      "verifiedAt": "2026-12-01",
+      "active": true
+    },
+    {
+      "name": "Minikāri",
+      "group": "3.1.gr.",
+      "category": "Other",
+      "institution": "Rīgas Jauniešu tehniskais centrs",
+      "teacher": "Juris Majors",
+      "address": "Bauskas iela 88, Rīga",
+      "room": "101.kab.",
+      "minimumAge": 7,
+      "maximumAge": 18,
+      "price": null,
+      "pricePeriod": null,
+      "schedules": [
+        {
+          "weekday": "Otrdiena",
+          "startTime": "15:00",
+          "endTime": "16:20"
+        },
+        {
+          "weekday": "Ceturtdiena",
+          "startTime": "16:30",
+          "endTime": "17:50"
+        }
+      ],
+      "contact": [],
+      "sourceUrl": "https://www.rjtc.lv/wp-content/uploads/2026/12/Bauskas-iela-1.12.2026.pdf",
+      "verifiedAt": "2026-12-01",
+      "active": true
+    },
+    {
+      "name": "Minikāri",
+      "group": "4.1.gr.",
+      "category": "Other",
+      "institution": "Rīgas Jauniešu tehniskais centrs",
+      "teacher": "Juris Majors",
+      "address": "Bauskas iela 88, Rīga",
+      "room": "101.kab.",
+      "minimumAge": 7,
+      "maximumAge": 18,
+      "price": null,
+      "pricePeriod": null,
+      "schedules": [
+        {
+          "weekday": "Trešdiena",
+          "startTime": "15:00",
+          "endTime": "16:20"
+        },
+        {
+          "weekday": "Piektdiena",
+          "startTime": "15:00",
+          "endTime": "16:20"
+        }
+      ],
+      "contact": [],
+      "sourceUrl": "https://www.rjtc.lv/wp-content/uploads/2026/12/Bauskas-iela-1.12.2026.pdf",
+      "verifiedAt": "2026-12-01",
+      "active": true
+    },
+    {
+      "name": "Kartingi",
+      "group": "1.1.gr.",
+      "category": "Engineering and technology",
+      "institution": "Rīgas Jauniešu tehniskais centrs",
+      "teacher": "Darjus Dargis",
+      "address": "Bauskas iela 88, Rīga",
+      "room": "001.kab.",
+      "minimumAge": 7,
+      "maximumAge": 18,
+      "price": null,
+      "pricePeriod": null,
+      "schedules": [
+        {
+          "weekday": "Pirmdiena",
+          "startTime": "15:00",
+          "endTime": "17:10"
+        }
+      ],
+      "contact": [
+        "ddargis@edu.riga.lv",
+        "T. 29744404"
+      ],
+      "sourceUrl": "https://www.rjtc.lv/wp-content/uploads/2026/12/Bauskas-iela-1.12.2026.pdf",
+      "verifiedAt": "2026-12-01",
+      "active": true
+    },
+    {
+      "name": "Kartingi",
+      "group": "2.1.gr.",
+      "category": "Engineering and technology",
+      "institution": "Rīgas Jauniešu tehniskais centrs",
+      "teacher": "Darjus Dargis",
+      "address": "Bauskas iela 88, Rīga",
+      "room": "001.kab.",
+      "minimumAge": 7,
+      "maximumAge": 18,
+      "price": null,
+      "pricePeriod": null,
+      "schedules": [
+        {
+          "weekday": "Pirmdiena",
+          "startTime": "17:15",
+          "endTime": "18:35"
+        },
+        {
+          "weekday": "Otrdiena",
+          "startTime": "15:00",
+          "endTime": "16:20"
+        }
+      ],
+      "contact": [
+        "ddargis@edu.riga.lv",
+        "T. 29744404"
+      ],
+      "sourceUrl": "https://www.rjtc.lv/wp-content/uploads/2026/12/Bauskas-iela-1.12.2026.pdf",
+      "verifiedAt": "2026-12-01",
+      "active": true
+    },
+    {
+      "name": "Kartingi",
+      "group": "3.1.gr.",
+      "category": "Engineering and technology",
+      "institution": "Rīgas Jauniešu tehniskais centrs",
+      "teacher": "Darjus Dargis",
+      "address": "Bauskas iela 88, Rīga",
+      "room": "001.kab.",
+      "minimumAge": 7,
+      "maximumAge": 18,
+      "price": null,
+      "pricePeriod": null,
+      "schedules": [
+        {
+          "weekday": "Otrdiena",
+          "startTime": "16:30",
+          "endTime": "17:50"
+        },
+        {
+          "weekday": "Piektdiena",
+          "startTime": "15:00",
+          "endTime": "16:20"
+        }
+      ],
+      "contact": [
+        "ddargis@edu.riga.lv",
+        "T. 29744404"
+      ],
+      "sourceUrl": "https://www.rjtc.lv/wp-content/uploads/2026/12/Bauskas-iela-1.12.2026.pdf",
+      "verifiedAt": "2026-12-01",
+      "active": true
+    },
+    {
+      "name": "Kartingi",
+      "group": "3.2.gr.",
+      "category": "Engineering and technology",
+      "institution": "Rīgas Jauniešu tehniskais centrs",
+      "teacher": "Darjus Dargis",
+      "address": "Bauskas iela 88, Rīga",
+      "room": "001.kab.",
+      "minimumAge": 7,
+      "maximumAge": 18,
+      "price": null,
+      "pricePeriod": null,
+      "schedules": [
+        {
+          "weekday": "Otrdiena",
+          "startTime": "18:00",
+          "endTime": "19:20"
+        },
+        {
+          "weekday": "Ceturtdiena",
+          "startTime": "15:00",
+          "endTime": "16:20"
+        }
+      ],
+      "contact": [
+        "ddargis@edu.riga.lv",
+        "T. 29744404"
+      ],
+      "sourceUrl": "https://www.rjtc.lv/wp-content/uploads/2026/12/Bauskas-iela-1.12.2026.pdf",
+      "verifiedAt": "2026-12-01",
+      "active": true
+    },
+    {
+      "name": "Kartingi",
+      "group": "4.1.gr.",
+      "category": "Engineering and technology",
+      "institution": "Rīgas Jauniešu tehniskais centrs",
+      "teacher": "Darjus Dargis",
+      "address": "Bauskas iela 88, Rīga",
+      "room": "001.kab.",
+      "minimumAge": 7,
+      "maximumAge": 18,
+      "price": null,
+      "pricePeriod": null,
+      "schedules": [
+        {
+          "weekday": "Ceturtdiena",
+          "startTime": "16:30",
+          "endTime": "17:50"
+        },
+        {
+          "weekday": "Piektdiena",
+          "startTime": "16:30",
+          "endTime": "18:40"
+        }
+      ],
+      "contact": [
+        "ddargis@edu.riga.lv",
+        "T. 29744404"
+      ],
+      "sourceUrl": "https://www.rjtc.lv/wp-content/uploads/2026/12/Bauskas-iela-1.12.2026.pdf",
+      "verifiedAt": "2026-12-01",
+      "active": true
+    },
+    {
+      "name": "Moto (mopēdi)",
+      "group": "1.1.gr.",
+      "category": "Engineering and technology",
+      "institution": "Rīgas Jauniešu tehniskais centrs",
+      "teacher": "Kaspars Brigzne",
+      "address": "Bauskas iela 88, Rīga",
+      "room": "001.kab., skolas laukums",
+      "minimumAge": 5,
+      "maximumAge": 6,
+      "price": null,
+      "pricePeriod": null,
+      "schedules": [
+        {
+          "weekday": "Otrdiena",
+          "startTime": "17:00",
+          "endTime": "18:40"
+        }
+      ],
+      "contact": [
+        "kbrigzne@edu.riga.lv"
+      ],
+      "sourceUrl": "https://www.rjtc.lv/wp-content/uploads/2026/12/Bauskas-iela-1.12.2026.pdf",
+      "verifiedAt": "2026-12-01",
+      "active": true
+    },
+    {
+      "name": "Moto (mopēdi)",
+      "group": "2.1.gr.",
+      "category": "Engineering and technology",
+      "institution": "Rīgas Jauniešu tehniskais centrs",
+      "teacher": "Kaspars Brigzne",
+      "address": "Bauskas iela 88, Rīga",
+      "room": "001.kab., skolas laukums",
+      "minimumAge": 7,
+      "maximumAge": 10,
+      "price": null,
+      "pricePeriod": null,
+      "schedules": [
+        {
+          "weekday": "Pirmdiena",
+          "startTime": "16:00",
+          "endTime": "18:10"
+        },
+        {
+          "weekday": "Trešdiena",
+          "startTime": "16:00",
+          "endTime": "17:20"
+        }
+      ],
+      "contact": [],
+      "sourceUrl": "https://www.rjtc.lv/wp-content/uploads/2026/12/Bauskas-iela-1.12.2026.pdf",
+      "verifiedAt": "2026-12-01",
+      "active": true
+    },
+    {
+      "name": "Moto (mopēdi)",
+      "group": "2.2.gr.",
+      "category": "Engineering and technology",
+      "institution": "Rīgas Jauniešu tehniskais centrs",
+      "teacher": "Kaspars Brigzne",
+      "address": "Bauskas iela 88, Rīga",
+      "room": "001.kab., skolas laukums",
+      "minimumAge": 7,
+      "maximumAge": 10,
+      "price": null,
+      "pricePeriod": null,
+      "schedules": [
+        {
+          "weekday": "Pirmdiena",
+          "startTime": "18:20",
+          "endTime": "20:30"
+        },
+        {
+          "weekday": "Ceturtdiena",
+          "startTime": "16:00",
+          "endTime": "17:20"
+        }
+      ],
+      "contact": [],
+      "sourceUrl": "https://www.rjtc.lv/wp-content/uploads/2026/12/Bauskas-iela-1.12.2026.pdf",
+      "verifiedAt": "2026-12-01",
+      "active": true
+    },
+    {
+      "name": "Moto (mopēdi)",
+      "group": "3.1.gr.",
+      "category": "Engineering and technology",
+      "institution": "Rīgas Jauniešu tehniskais centrs",
+      "teacher": "Kaspars Brigzne",
+      "address": "Bauskas iela 88, Rīga",
+      "room": "001.kab., skolas laukums",
+      "minimumAge": 11,
+      "maximumAge": 14,
+      "price": null,
+      "pricePeriod": null,
+      "schedules": [
+        {
+          "weekday": "Trešdiena",
+          "startTime": "17:30",
+          "endTime": "18:50"
+        },
+        {
+          "weekday": "Ceturtdiena",
+          "startTime": "17:30",
+          "endTime": "18:50"
+        },
+        {
+          "weekday": "Piektdiena",
+          "startTime": "17:30",
+          "endTime": "18:50"
+        }
+      ],
+      "contact": [],
+      "sourceUrl": "https://www.rjtc.lv/wp-content/uploads/2026/12/Bauskas-iela-1.12.2026.pdf",
+      "verifiedAt": "2026-12-01",
+      "active": true
+    },
+    {
+      "name": "Moto (mopēdi)",
+      "group": "4.1.gr.",
+      "category": "Engineering and technology",
+      "institution": "Rīgas Jauniešu tehniskais centrs",
+      "teacher": "Kaspars Brigzne",
+      "address": "Bauskas iela 88, Rīga",
+      "room": "001.kab., skolas laukums",
+      "minimumAge": 15,
+      "maximumAge": 25,
+      "price": null,
+      "pricePeriod": null,
+      "schedules": [
+        {
+          "weekday": "Trešdiena",
+          "startTime": "19:00",
+          "endTime": "20:20"
+        },
+        {
+          "weekday": "Ceturtdiena",
+          "startTime": "19:00",
+          "endTime": "20:20"
+        },
+        {
+          "weekday": "Piektdiena",
+          "startTime": "19:00",
+          "endTime": "20:20"
+        }
+      ],
+      "contact": [],
+      "sourceUrl": "https://www.rjtc.lv/wp-content/uploads/2026/12/Bauskas-iela-1.12.2026.pdf",
+      "verifiedAt": "2026-12-01",
+      "active": true
+    },
+    {
+      "name": "CNC un lāzergravēšanas pamati",
+      "group": "1.1.gr.",
+      "category": "Engineering and technology",
+      "institution": "Rīgas Jauniešu tehniskais centrs",
+      "teacher": "Maija Biteniece",
+      "address": "Bauskas iela 88, Rīga",
+      "room": "402. kab. 002.kab.",
+      "minimumAge": 7,
+      "maximumAge": 12,
+      "price": null,
+      "pricePeriod": null,
+      "schedules": [
+        {
+          "weekday": "Trešdiena",
+          "startTime": "17:10",
+          "endTime": "18:30"
+        },
+        {
+          "weekday": "Sestdiena",
+          "startTime": "10:00",
+          "endTime": "11:20"
+        }
+      ],
+      "contact": [
+        "mbiteniece@edu.riga.lv"
+      ],
+      "sourceUrl": "https://www.rjtc.lv/wp-content/uploads/2026/12/Bauskas-iela-1.12.2026.pdf",
+      "verifiedAt": "2026-12-01",
+      "active": true
+    },
+    {
+      "name": "CNC un lāzergravēšanas pamati",
+      "group": "1.2.gr.",
+      "category": "Engineering and technology",
+      "institution": "Rīgas Jauniešu tehniskais centrs",
+      "teacher": "Maija Biteniece",
+      "address": "Bauskas iela 88, Rīga",
+      "room": "402. kab. 002.kab.",
+      "minimumAge": 7,
+      "maximumAge": 12,
+      "price": null,
+      "pricePeriod": null,
+      "schedules": [
+        {
+          "weekday": "Trešdiena",
+          "startTime": "18:40",
+          "endTime": "20:00"
+        },
+        {
+          "weekday": "Sestdiena",
+          "startTime": "11:30",
+          "endTime": "12:50"
+        }
+      ],
+      "contact": [
+        "mbiteniece@edu.riga.lv"
+      ],
+      "sourceUrl": "https://www.rjtc.lv/wp-content/uploads/2026/12/Bauskas-iela-1.12.2026.pdf",
+      "verifiedAt": "2026-12-01",
+      "active": true
+    },
+    {
+      "name": "Prototipēšana",
+      "group": "1.1.gr.",
+      "category": "Other",
+      "institution": "Rīgas Jauniešu tehniskais centrs",
+      "teacher": "Maija Biteniece",
+      "address": "Bauskas iela 88, Rīga",
+      "room": "402. kab. 002.kab.",
+      "minimumAge": 10,
+      "maximumAge": 25,
+      "price": null,
+      "pricePeriod": null,
+      "schedules": [
+        {
+          "weekday": "Pirmdiena",
+          "startTime": "17:10",
+          "endTime": "18:30"
+        },
+        {
+          "weekday": "Ceturtdiena",
+          "startTime": "15:40",
+          "endTime": "17:00"
+        }
+      ],
+      "contact": [
+        "mbiteniece@edu.riga.lv"
+      ],
+      "sourceUrl": "https://www.rjtc.lv/wp-content/uploads/2026/12/Bauskas-iela-1.12.2026.pdf",
+      "verifiedAt": "2026-12-01",
+      "active": true
+    },
+    {
+      "name": "Prototipēšana",
+      "group": "1.2.gr.",
+      "category": "Other",
+      "institution": "Rīgas Jauniešu tehniskais centrs",
+      "teacher": "Maija Biteniece",
+      "address": "Bauskas iela 88, Rīga",
+      "room": "402. kab. 002.kab. 408.kab.",
+      "minimumAge": 10,
+      "maximumAge": 25,
+      "price": null,
+      "pricePeriod": null,
+      "schedules": [
+        {
+          "weekday": "Trešdiena",
+          "startTime": "15:40",
+          "endTime": "17:00"
+        },
+        {
+          "weekday": "Ceturtdiena",
+          "startTime": "17:10",
+          "endTime": "18:30"
+        }
+      ],
+      "contact": [
+        "mbiteniece@edu.riga.lv"
+      ],
+      "sourceUrl": "https://www.rjtc.lv/wp-content/uploads/2026/12/Bauskas-iela-1.12.2026.pdf",
+      "verifiedAt": "2026-12-01",
+      "active": true
+    },
+    {
+      "name": "Lietišķā datorika - Sāc programmēt",
+      "group": "1.1.gr.",
+      "category": "Robotics and programming",
+      "institution": "Rīgas Jauniešu tehniskais centrs",
+      "teacher": "Indra Siksaliete",
+      "address": "Bauskas iela 88, Rīga",
+      "room": "408.kab.",
+      "minimumAge": 7,
+      "maximumAge": 15,
+      "price": null,
+      "pricePeriod": null,
+      "schedules": [
+        {
+          "weekday": "Pirmdiena",
+          "startTime": "17:10",
+          "endTime": "19:10"
+        }
+      ],
+      "contact": [
+        "T.26035885"
+      ],
+      "sourceUrl": "https://www.rjtc.lv/wp-content/uploads/2026/12/Bauskas-iela-1.12.2026.pdf",
+      "verifiedAt": "2026-12-01",
+      "active": true
+    },
+    {
+      "name": "Digitālās prasmes mācību platformā Minecraft Education",
+      "group": "1.1.gr.",
+      "category": "Robotics and programming",
+      "institution": "Rīgas Jauniešu tehniskais centrs",
+      "teacher": "Audrjus Dargis",
+      "address": "Bauskas iela 88, Rīga",
+      "room": "410.kab.",
+      "minimumAge": 7,
+      "maximumAge": 9,
+      "price": null,
+      "pricePeriod": null,
+      "schedules": [
+        {
+          "weekday": "Trešdiena",
+          "startTime": "16:50",
+          "endTime": "18:10"
+        },
+        {
+          "weekday": "Ceturtdiena",
+          "startTime": "16:50",
+          "endTime": "18:10"
+        }
+      ],
+      "contact": [
+        "adargis2@edu.riga.lv"
+      ],
+      "sourceUrl": "https://www.rjtc.lv/wp-content/uploads/2026/12/Bauskas-iela-1.12.2026.pdf",
+      "verifiedAt": "2026-12-01",
+      "active": true
+    },
+    {
+      "name": "Digitālās prasmes mācību platformā Minecraft Education",
+      "group": "1.2.gr.",
+      "category": "Robotics and programming",
+      "institution": "Rīgas Jauniešu tehniskais centrs",
+      "teacher": "Audrjus Dargis",
+      "address": "Bauskas iela 88, Rīga",
+      "room": "410.kab.",
+      "minimumAge": 7,
+      "maximumAge": 9,
+      "price": null,
+      "pricePeriod": null,
+      "schedules": [
+        {
+          "weekday": "Trešdiena",
+          "startTime": "18:15",
+          "endTime": "19:35"
+        },
+        {
+          "weekday": "Ceturtdiena",
+          "startTime": "18:15",
+          "endTime": "19:35"
+        }
+      ],
+      "contact": [],
+      "sourceUrl": "https://www.rjtc.lv/wp-content/uploads/2026/12/Bauskas-iela-1.12.2026.pdf",
+      "verifiedAt": "2026-12-01",
+      "active": true
+    },
+    {
+      "name": "Digitālās prasmes mācību platformā Minecraft Education",
+      "group": "1.3.gr.",
+      "category": "Robotics and programming",
+      "institution": "Rīgas Jauniešu tehniskais centrs",
+      "teacher": "Audrjus Dargis",
+      "address": "Bauskas iela 88, Rīga",
+      "room": "410.kab.",
+      "minimumAge": 10,
+      "maximumAge": 25,
+      "price": null,
+      "pricePeriod": null,
+      "schedules": [
+        {
+          "weekday": "Otrdiena",
+          "startTime": "16:50",
+          "endTime": "18:10"
+        },
+        {
+          "weekday": "Ceturtdiena",
+          "startTime": "19:40",
+          "endTime": "21:00"
+        }
+      ],
+      "contact": [],
+      "sourceUrl": "https://www.rjtc.lv/wp-content/uploads/2026/12/Bauskas-iela-1.12.2026.pdf",
+      "verifiedAt": "2026-12-01",
+      "active": true
+    },
+    {
+      "name": "Digitālās prasmes mācību platformā Minecraft Education",
+      "group": "1.4.gr.",
+      "category": "Robotics and programming",
+      "institution": "Rīgas Jauniešu tehniskais centrs",
+      "teacher": "Audrjus Dargis",
+      "address": "Bauskas iela 88, Rīga",
+      "room": "410.kab.",
+      "minimumAge": 10,
+      "maximumAge": 25,
+      "price": null,
+      "pricePeriod": null,
+      "schedules": [
+        {
+          "weekday": "Otrdiena",
+          "startTime": "18:15",
+          "endTime": "19:35"
+        },
+        {
+          "weekday": "Trešdiena",
+          "startTime": "19:40",
+          "endTime": "21:00"
+        }
+      ],
+      "contact": [],
+      "sourceUrl": "https://www.rjtc.lv/wp-content/uploads/2026/12/Bauskas-iela-1.12.2026.pdf",
+      "verifiedAt": "2026-12-01",
+      "active": true
+    },
+    {
+      "name": "Roblox un citas lietas",
+      "group": "1.1.gr.",
+      "category": "Robotics and programming",
+      "institution": "Rīgas Jauniešu tehniskais centrs",
+      "teacher": "Filips Jānis J ē g e r m anis",
+      "address": "Bauskas iela 88, Rīga",
+      "room": "406.kab.",
+      "minimumAge": 7,
+      "maximumAge": 15,
+      "price": null,
+      "pricePeriod": null,
+      "schedules": [
+        {
+          "weekday": "Pirmdiena",
+          "startTime": "15:00",
+          "endTime": "16:20"
+        },
+        {
+          "weekday": "Piektdiena",
+          "startTime": "15:00",
+          "endTime": "16:20"
+        }
+      ],
+      "contact": [
+        "filips.jegermanis@gmail.co"
+      ],
+      "sourceUrl": "https://www.rjtc.lv/wp-content/uploads/2026/12/Bauskas-iela-1.12.2026.pdf",
+      "verifiedAt": "2026-12-01",
+      "active": true
+    },
+    {
+      "name": "Roblox un citas lietas",
+      "group": "1.2.gr.",
+      "category": "Robotics and programming",
+      "institution": "Rīgas Jauniešu tehniskais centrs",
+      "teacher": "Filips Jānis J ē g e r m anis",
+      "address": "Bauskas iela 88, Rīga",
+      "room": "406.kab.",
+      "minimumAge": 7,
+      "maximumAge": 15,
+      "price": null,
+      "pricePeriod": null,
+      "schedules": [
+        {
+          "weekday": "Pirmdiena",
+          "startTime": "16:30",
+          "endTime": "17:50"
+        },
+        {
+          "weekday": "Piektdiena",
+          "startTime": "16:30",
+          "endTime": "17:50"
+        }
+      ],
+      "contact": [
+        "filips.jegermanis@gmail.co"
+      ],
+      "sourceUrl": "https://www.rjtc.lv/wp-content/uploads/2026/12/Bauskas-iela-1.12.2026.pdf",
+      "verifiedAt": "2026-12-01",
+      "active": true
+    },
+    {
+      "name": "Roblox un citas lietas",
+      "group": "1.3.gr.",
+      "category": "Robotics and programming",
+      "institution": "Rīgas Jauniešu tehniskais centrs",
+      "teacher": "Filips Jānis J ē g e r m anis",
+      "address": "Bauskas iela 88, Rīga",
+      "room": "406.kab.",
+      "minimumAge": 7,
+      "maximumAge": 15,
+      "price": null,
+      "pricePeriod": null,
+      "schedules": [
+        {
+          "weekday": "Pirmdiena",
+          "startTime": "18:00",
+          "endTime": "19:20"
+        },
+        {
+          "weekday": "Piektdiena",
+          "startTime": "18:00",
+          "endTime": "19:20"
+        }
+      ],
+      "contact": [
+        "filips.jegermanis@gmail.co"
+      ],
+      "sourceUrl": "https://www.rjtc.lv/wp-content/uploads/2026/12/Bauskas-iela-1.12.2026.pdf",
+      "verifiedAt": "2026-12-01",
+      "active": true
+    },
+    {
+      "name": "Datorgrafika",
+      "group": "1.1.gr.",
+      "category": "Robotics and programming",
+      "institution": "Rīgas Jauniešu tehniskais centrs",
+      "teacher": "Maija Biteniece",
+      "address": "Bauskas iela 88, Rīga",
+      "room": "410.kab.",
+      "minimumAge": 10,
+      "maximumAge": 25,
+      "price": null,
+      "pricePeriod": null,
+      "schedules": [
+        {
+          "weekday": "Pirmdiena",
+          "startTime": "15:40",
+          "endTime": "17:00"
+        },
+        {
+          "weekday": "Piektdiena",
+          "startTime": "15:40",
+          "endTime": "17:00"
+        }
+      ],
+      "contact": [
+        "mbiteniece@edu.riga.lv"
+      ],
+      "sourceUrl": "https://www.rjtc.lv/wp-content/uploads/2026/12/Bauskas-iela-1.12.2026.pdf",
+      "verifiedAt": "2026-12-01",
+      "active": true
+    },
+    {
+      "name": "Datorgrafika",
+      "group": "2.1.gr.",
+      "category": "Robotics and programming",
+      "institution": "Rīgas Jauniešu tehniskais centrs",
+      "teacher": "Maija Biteniece",
+      "address": "Bauskas iela 88, Rīga",
+      "room": "410.kab.",
+      "minimumAge": 10,
+      "maximumAge": 25,
+      "price": null,
+      "pricePeriod": null,
+      "schedules": [
+        {
+          "weekday": "Pirmdiena",
+          "startTime": "18:40",
+          "endTime": "20:00"
+        },
+        {
+          "weekday": "Piektdiena",
+          "startTime": "17:10",
+          "endTime": "18:30"
+        }
+      ],
+      "contact": [
+        "mbiteniece@edu.riga.lv"
+      ],
+      "sourceUrl": "https://www.rjtc.lv/wp-content/uploads/2026/12/Bauskas-iela-1.12.2026.pdf",
+      "verifiedAt": "2026-12-01",
+      "active": true
+    },
+    {
+      "name": "Keramika",
+      "group": "1.1.gr.",
+      "category": "Art and creativity",
+      "institution": "Rīgas Jauniešu tehniskais centrs",
+      "teacher": "E v a G r ī n b e r g a",
+      "address": "Bauskas iela 88, Rīga",
+      "room": "407.kab.",
+      "minimumAge": 7,
+      "maximumAge": 25,
+      "price": null,
+      "pricePeriod": null,
+      "schedules": [
+        {
+          "weekday": "Otrdiena",
+          "startTime": "15:00",
+          "endTime": "16:20"
+        },
+        {
+          "weekday": "Piektdiena",
+          "startTime": "15:50",
+          "endTime": "17:10"
+        }
+      ],
+      "contact": [
+        "eliepina31@edu.riga.lv"
+      ],
+      "sourceUrl": "https://www.rjtc.lv/wp-content/uploads/2026/12/Bauskas-iela-1.12.2026.pdf",
+      "verifiedAt": "2026-12-01",
+      "active": true
+    },
+    {
+      "name": "Keramika",
+      "group": "1.2.gr.",
+      "category": "Art and creativity",
+      "institution": "Rīgas Jauniešu tehniskais centrs",
+      "teacher": "E v a G r ī n b e r g a",
+      "address": "Bauskas iela 88, Rīga",
+      "room": "407.kab.",
+      "minimumAge": 3,
+      "maximumAge": 6,
+      "price": null,
+      "pricePeriod": null,
+      "schedules": [
+        {
+          "weekday": "Otrdiena",
+          "startTime": "16:30",
+          "endTime": "17:30"
+        },
+        {
+          "weekday": "Piektdiena",
+          "startTime": "17:20",
+          "endTime": "18:20"
+        }
+      ],
+      "contact": [],
+      "sourceUrl": "https://www.rjtc.lv/wp-content/uploads/2026/12/Bauskas-iela-1.12.2026.pdf",
+      "verifiedAt": "2026-12-01",
+      "active": true
+    },
+    {
+      "name": "Keramika",
+      "group": "1.3.gr.",
+      "category": "Art and creativity",
+      "institution": "Rīgas Jauniešu tehniskais centrs",
+      "teacher": "E v a G r ī n b e r g a",
+      "address": "Bauskas iela 88, Rīga",
+      "room": "407.kab.",
+      "minimumAge": 3,
+      "maximumAge": 6,
+      "price": null,
+      "pricePeriod": null,
+      "schedules": [
+        {
+          "weekday": "Otrdiena",
+          "startTime": "17:40",
+          "endTime": "18:40"
+        },
+        {
+          "weekday": "Piektdiena",
+          "startTime": "18:30",
+          "endTime": "19:30"
+        }
+      ],
+      "contact": [],
+      "sourceUrl": "https://www.rjtc.lv/wp-content/uploads/2026/12/Bauskas-iela-1.12.2026.pdf",
+      "verifiedAt": "2026-12-01",
+      "active": true
+    },
+    {
+      "name": "Keramika",
+      "group": "1.4.gr.",
+      "category": "Art and creativity",
+      "institution": "Rīgas Jauniešu tehniskais centrs",
+      "teacher": "E v a G r ī n b e r g a",
+      "address": "Bauskas iela 88, Rīga",
+      "room": "407.kab.",
+      "minimumAge": 3,
+      "maximumAge": 6,
+      "price": null,
+      "pricePeriod": null,
+      "schedules": [
+        {
+          "weekday": "Pirmdiena",
+          "startTime": "15:50",
+          "endTime": "17:20"
+        }
+      ],
+      "contact": [],
+      "sourceUrl": "https://www.rjtc.lv/wp-content/uploads/2026/12/Bauskas-iela-1.12.2026.pdf",
+      "verifiedAt": "2026-12-01",
+      "active": true
+    },
+    {
+      "name": "Keramika",
+      "group": "1.5.gr.",
+      "category": "Art and creativity",
+      "institution": "Rīgas Jauniešu tehniskais centrs",
+      "teacher": "E v a G r ī n b e r g a",
+      "address": "Bauskas iela 88, Rīga",
+      "room": "407.kab.",
+      "minimumAge": 3,
+      "maximumAge": 6,
+      "price": null,
+      "pricePeriod": null,
+      "schedules": [
+        {
+          "weekday": "Pirmdiena",
+          "startTime": "17:30",
+          "endTime": "19:00"
+        }
+      ],
+      "contact": [],
+      "sourceUrl": "https://www.rjtc.lv/wp-content/uploads/2026/12/Bauskas-iela-1.12.2026.pdf",
+      "verifiedAt": "2026-12-01",
+      "active": true
+    },
+    {
+      "name": "Stikla dizains",
+      "group": "1.1.gr.",
+      "category": "Other",
+      "institution": "Rīgas Jauniešu tehniskais centrs",
+      "teacher": "Valdis Putniņš",
+      "address": "Bauskas iela 88, Rīga",
+      "room": "407.kab.",
+      "minimumAge": 10,
+      "maximumAge": 25,
+      "price": null,
+      "pricePeriod": null,
+      "schedules": [
+        {
+          "weekday": "Sestdiena",
+          "startTime": "10:00",
+          "endTime": "12:50"
+        }
+      ],
+      "contact": [
+        "valdisp@tvnet.lv"
+      ],
+      "sourceUrl": "https://www.rjtc.lv/wp-content/uploads/2026/12/Bauskas-iela-1.12.2026.pdf",
+      "verifiedAt": "2026-12-01",
+      "active": true
+    },
+    {
+      "name": "Stikla dizains",
+      "group": "1.2.gr.",
+      "category": "Other",
+      "institution": "Rīgas Jauniešu tehniskais centrs",
+      "teacher": "Valdis Putniņš",
+      "address": "Bauskas iela 88, Rīga",
+      "room": "407.kab.",
+      "minimumAge": 10,
+      "maximumAge": 25,
+      "price": null,
+      "pricePeriod": null,
+      "schedules": [
+        {
+          "weekday": "Sestdiena",
+          "startTime": "13:00",
+          "endTime": "15:50"
+        }
+      ],
+      "contact": [
+        "valdisp@tvnet.lv"
+      ],
+      "sourceUrl": "https://www.rjtc.lv/wp-content/uploads/2026/12/Bauskas-iela-1.12.2026.pdf",
+      "verifiedAt": "2026-12-01",
+      "active": true
+    },
+    {
+      "name": "Mazā matemātikas universitāte",
+      "group": "1.1.gr.",
+      "category": "Science and mathematics",
+      "institution": "Rīgas Jauniešu tehniskais centrs",
+      "teacher": "Indra Siksaliete",
+      "address": "Bauskas iela 88, Rīga",
+      "room": "408.kab.",
+      "minimumAge": 7,
+      "maximumAge": 10,
+      "price": null,
+      "pricePeriod": null,
+      "schedules": [
+        {
+          "weekday": "Pirmdiena",
+          "startTime": "15:00",
+          "endTime": "17:00"
+        }
+      ],
+      "contact": [
+        "indra.siksaliete@gmail.com",
+        "T.26035885"
+      ],
+      "sourceUrl": "https://www.rjtc.lv/wp-content/uploads/2026/12/Bauskas-iela-1.12.2026.pdf",
+      "verifiedAt": "2026-12-01",
+      "active": true
+    },
+    {
+      "name": "Video jaunrades un montāžas pulciņš - Filmu studija",
+      "group": "1.1.gr.",
+      "category": "Media and digital arts",
+      "institution": "Rīgas Jauniešu tehniskais centrs",
+      "teacher": "Inga Nestere",
+      "address": "Bauskas iela 88, Rīga",
+      "room": "412.kab.",
+      "minimumAge": 7,
+      "maximumAge": 25,
+      "price": null,
+      "pricePeriod": null,
+      "schedules": [
+        {
+          "weekday": "Otrdiena",
+          "startTime": "15:00",
+          "endTime": "16:20"
+        },
+        {
+          "weekday": "Ceturtdiena",
+          "startTime": "15:00",
+          "endTime": "16:20"
+        }
+      ],
+      "contact": [
+        "inga.nestere@gmail.com"
+      ],
+      "sourceUrl": "https://www.rjtc.lv/wp-content/uploads/2026/12/Bauskas-iela-1.12.2026.pdf",
+      "verifiedAt": "2026-12-01",
+      "active": true
+    },
+    {
+      "name": "Video jaunrades un montāžas pulciņš - Filmu studija",
+      "group": "1.2.gr.",
+      "category": "Media and digital arts",
+      "institution": "Rīgas Jauniešu tehniskais centrs",
+      "teacher": "Inga Nestere",
+      "address": "Bauskas iela 88, Rīga",
+      "room": "412.kab.",
+      "minimumAge": 7,
+      "maximumAge": 25,
+      "price": null,
+      "pricePeriod": null,
+      "schedules": [
+        {
+          "weekday": "Otrdiena",
+          "startTime": "16:30",
+          "endTime": "17:50"
+        },
+        {
+          "weekday": "Ceturtdiena",
+          "startTime": "16:30",
+          "endTime": "17:50"
+        }
+      ],
+      "contact": [],
+      "sourceUrl": "https://www.rjtc.lv/wp-content/uploads/2026/12/Bauskas-iela-1.12.2026.pdf",
+      "verifiedAt": "2026-12-01",
+      "active": true
+    },
+    {
+      "name": "Video jaunrades un montāžas pulciņš - Filmu studija",
+      "group": "1.3.gr.",
+      "category": "Media and digital arts",
+      "institution": "Rīgas Jauniešu tehniskais centrs",
+      "teacher": "Inga Nestere",
+      "address": "Bauskas iela 88, Rīga",
+      "room": "412.kab.",
+      "minimumAge": 7,
+      "maximumAge": 25,
+      "price": null,
+      "pricePeriod": null,
+      "schedules": [
+        {
+          "weekday": "Piektdiena",
+          "startTime": "15:00",
+          "endTime": "17:50"
+        }
+      ],
+      "contact": [],
+      "sourceUrl": "https://www.rjtc.lv/wp-content/uploads/2026/12/Bauskas-iela-1.12.2026.pdf",
+      "verifiedAt": "2026-12-01",
+      "active": true
+    },
+    {
+      "name": "Foto pulciņš",
+      "group": "1.1.gr.",
+      "category": "Other",
+      "institution": "Rīgas Jauniešu tehniskais centrs",
+      "teacher": "Inga Nestere",
+      "address": "Bauskas iela 88, Rīga",
+      "room": "412.kab.",
+      "minimumAge": 7,
+      "maximumAge": 25,
+      "price": null,
+      "pricePeriod": null,
+      "schedules": [
+        {
+          "weekday": "Pirmdiena",
+          "startTime": "15:00",
+          "endTime": "17:05"
+        },
+        {
+          "weekday": "Ceturtdiena",
+          "startTime": "18:00",
+          "endTime": "18:40"
+        }
+      ],
+      "contact": [
+        "inga.nestere@gmail.com"
+      ],
+      "sourceUrl": "https://www.rjtc.lv/wp-content/uploads/2026/12/Bauskas-iela-1.12.2026.pdf",
+      "verifiedAt": "2026-12-01",
+      "active": true
+    },
+    {
+      "name": "Foto pulciņš",
+      "group": "1.2.gr.",
+      "category": "Other",
+      "institution": "Rīgas Jauniešu tehniskais centrs",
+      "teacher": "Inga Nestere",
+      "address": "Bauskas iela 88, Rīga",
+      "room": "412.kab.",
+      "minimumAge": 7,
+      "maximumAge": 25,
+      "price": null,
+      "pricePeriod": null,
+      "schedules": [
+        {
+          "weekday": "Pirmdiena",
+          "startTime": "17:15",
+          "endTime": "19:15"
+        },
+        {
+          "weekday": "Ceturtdiena",
+          "startTime": "18:50",
+          "endTime": "19:30"
+        }
+      ],
+      "contact": [],
+      "sourceUrl": "https://www.rjtc.lv/wp-content/uploads/2026/12/Bauskas-iela-1.12.2026.pdf",
+      "verifiedAt": "2026-12-01",
+      "active": true
+    },
+    {
+      "name": "Spēļu grafiskais dizains (Blender)",
+      "group": "1.1.gr.",
+      "category": "Other",
+      "institution": "Rīgas Jauniešu tehniskais centrs",
+      "teacher": "Filips Jānis Jēgermanis",
+      "address": "Bauskas iela 88, Rīga",
+      "room": "406.kab.",
+      "minimumAge": 7,
+      "maximumAge": 15,
+      "price": null,
+      "pricePeriod": null,
+      "schedules": [
+        {
+          "weekday": "Otrdiena",
+          "startTime": "16:00",
+          "endTime": "17:20"
+        },
+        {
+          "weekday": "Trešdiena",
+          "startTime": "16:00",
+          "endTime": "17:20"
+        }
+      ],
+      "contact": [
+        "filips.jegermanis@gmail.co"
+      ],
+      "sourceUrl": "https://www.rjtc.lv/wp-content/uploads/2026/12/Bauskas-iela-1.12.2026.pdf",
+      "verifiedAt": "2026-12-01",
+      "active": true
+    },
+    {
+      "name": "Animācija",
+      "group": "1.1.gr.",
+      "category": "Other",
+      "institution": "Rīgas Jauniešu tehniskais centrs",
+      "teacher": "Dace Liepa",
+      "address": "Bauskas iela 88, Rīga",
+      "room": "304.kab.",
+      "minimumAge": 7,
+      "maximumAge": 25,
+      "price": null,
+      "pricePeriod": null,
+      "schedules": [
+        {
+          "weekday": "Pirmdiena",
+          "startTime": "17:00",
+          "endTime": "18:20"
+        },
+        {
+          "weekday": "Trešdiena",
+          "startTime": "17:00",
+          "endTime": "18:20"
+        }
+      ],
+      "contact": [
+        "dace_liepa@inbox.lv"
+      ],
+      "sourceUrl": "https://www.rjtc.lv/wp-content/uploads/2026/12/Bauskas-iela-1.12.2026.pdf",
+      "verifiedAt": "2026-12-01",
+      "active": true
+    },
+    {
+      "name": "Animācija",
+      "group": "1.2.gr.",
+      "category": "Other",
+      "institution": "Rīgas Jauniešu tehniskais centrs",
+      "teacher": "Dace Liepa",
+      "address": "Bauskas iela 88, Rīga",
+      "room": "304.kab.",
+      "minimumAge": 7,
+      "maximumAge": 25,
+      "price": null,
+      "pricePeriod": null,
+      "schedules": [
+        {
+          "weekday": "Pirmdiena",
+          "startTime": "18:30",
+          "endTime": "19:50"
+        },
+        {
+          "weekday": "Trešdiena",
+          "startTime": "18:30",
+          "endTime": "19:50"
+        }
+      ],
+      "contact": [],
+      "sourceUrl": "https://www.rjtc.lv/wp-content/uploads/2026/12/Bauskas-iela-1.12.2026.pdf",
+      "verifiedAt": "2026-12-01",
+      "active": true
+    },
+    {
+      "name": "Mazā Bioloģijas universitāte",
+      "group": "1.1.gr.",
+      "category": "Science and mathematics",
+      "institution": "Rīgas Jauniešu tehniskais centrs",
+      "teacher": "Aija Ruģēna",
+      "address": "Bauskas iela 88, Rīga",
+      "room": "305.kab.",
+      "minimumAge": 7,
+      "maximumAge": 14,
+      "price": null,
+      "pricePeriod": null,
+      "schedules": [
+        {
+          "weekday": "Pirmdiena",
+          "startTime": "15:30",
+          "endTime": "17:50"
+        }
+      ],
+      "contact": [
+        "arugena@edu.riga.lv"
+      ],
+      "sourceUrl": "https://www.rjtc.lv/wp-content/uploads/2026/12/Bauskas-iela-1.12.2026.pdf",
+      "verifiedAt": "2026-12-01",
+      "active": true
+    },
+    {
+      "name": "Mazā Bioloģijas universitāte",
+      "group": "1.2.gr.",
+      "category": "Science and mathematics",
+      "institution": "Rīgas Jauniešu tehniskais centrs",
+      "teacher": "Aija Ruģēna",
+      "address": "Bauskas iela 88, Rīga",
+      "room": "305.kab.",
+      "minimumAge": 7,
+      "maximumAge": 14,
+      "price": null,
+      "pricePeriod": null,
+      "schedules": [
+        {
+          "weekday": "Pirmdiena",
+          "startTime": "18:00",
+          "endTime": "20:10"
+        }
+      ],
+      "contact": [
+        "arugena@edu.riga.lv"
+      ],
+      "sourceUrl": "https://www.rjtc.lv/wp-content/uploads/2026/12/Bauskas-iela-1.12.2026.pdf",
+      "verifiedAt": "2026-12-01",
+      "active": true
+    },
+    {
+      "name": "Zaļā pēda",
+      "group": "1.1.gr.",
+      "category": "Other",
+      "institution": "Rīgas Jauniešu tehniskais centrs",
+      "teacher": "Indra Siksaliete",
+      "address": "Bauskas iela 88, Rīga",
+      "room": "305.kab.",
+      "minimumAge": 7,
+      "maximumAge": 12,
+      "price": null,
+      "pricePeriod": null,
+      "schedules": [
+        {
+          "weekday": "Sestdiena",
+          "startTime": "9:00",
+          "endTime": "12:00"
+        }
+      ],
+      "contact": [
+        "indra.siksaliete@gmail.com",
+        "T.26035885"
+      ],
+      "sourceUrl": "https://www.rjtc.lv/wp-content/uploads/2026/12/Bauskas-iela-1.12.2026.pdf",
+      "verifiedAt": "2026-12-01",
+      "active": true
+    },
+    {
+      "name": "Makšķerēšanas un akvāriju pasaule",
+      "group": "1.1.gr.",
+      "category": "Outdoor activities",
+      "institution": "Rīgas Jauniešu tehniskais centrs",
+      "teacher": "Valters Gobiņš",
+      "address": "Bauskas iela 88, Rīga",
+      "room": "307.kab.",
+      "minimumAge": 6,
+      "maximumAge": 16,
+      "price": null,
+      "pricePeriod": null,
+      "schedules": [
+        {
+          "weekday": "Otrdiena",
+          "startTime": "16:00",
+          "endTime": "17:20"
+        },
+        {
+          "weekday": "Ceturtdiena",
+          "startTime": "16:00",
+          "endTime": "17:20"
+        }
+      ],
+      "contact": [
+        "vgobins@edu.riga.lv"
+      ],
+      "sourceUrl": "https://www.rjtc.lv/wp-content/uploads/2026/12/Bauskas-iela-1.12.2026.pdf",
+      "verifiedAt": "2026-12-01",
+      "active": true
+    },
+    {
+      "name": "Makšķerēšanas un akvāriju pasaule",
+      "group": "1.2.gr.",
+      "category": "Outdoor activities",
+      "institution": "Rīgas Jauniešu tehniskais centrs",
+      "teacher": "Valters Gobiņš",
+      "address": "Bauskas iela 88, Rīga",
+      "room": "307.kab.",
+      "minimumAge": 6,
+      "maximumAge": 16,
+      "price": null,
+      "pricePeriod": null,
+      "schedules": [
+        {
+          "weekday": "Otrdiena",
+          "startTime": "17:35",
+          "endTime": "18:55"
+        },
+        {
+          "weekday": "Ceturtdiena",
+          "startTime": "17:35",
+          "endTime": "18:55"
+        }
+      ],
+      "contact": [
+        "vgobins@edu.riga.lv"
+      ],
+      "sourceUrl": "https://www.rjtc.lv/wp-content/uploads/2026/12/Bauskas-iela-1.12.2026.pdf",
+      "verifiedAt": "2026-12-01",
+      "active": true
+    },
+    {
+      "name": "Cita ķīmija",
+      "group": "1.1.gr.",
+      "category": "Other",
+      "institution": "Rīgas Jauniešu tehniskais centrs",
+      "teacher": "Helēna Fučadži",
+      "address": "Bauskas iela 88, Rīga",
+      "room": "305.kab.",
+      "minimumAge": 7,
+      "maximumAge": 10,
+      "price": null,
+      "pricePeriod": null,
+      "schedules": [
+        {
+          "weekday": "Otrdiena",
+          "startTime": "15:00",
+          "endTime": "16:20"
+        },
+        {
+          "weekday": "Ceturtdiena",
+          "startTime": "15:00",
+          "endTime": "16:20"
+        }
+      ],
+      "contact": [
+        "helenafucadzi@gmail.com"
+      ],
+      "sourceUrl": "https://www.rjtc.lv/wp-content/uploads/2026/12/Bauskas-iela-1.12.2026.pdf",
+      "verifiedAt": "2026-12-01",
+      "active": true
+    },
+    {
+      "name": "Cita ķīmija",
+      "group": "1.2.gr.",
+      "category": "Other",
+      "institution": "Rīgas Jauniešu tehniskais centrs",
+      "teacher": "Helēna Fučadži",
+      "address": "Bauskas iela 88, Rīga",
+      "room": "305.kab.",
+      "minimumAge": 10,
+      "maximumAge": 12,
+      "price": null,
+      "pricePeriod": null,
+      "schedules": [
+        {
+          "weekday": "Otrdiena",
+          "startTime": "16:30",
+          "endTime": "17:50"
+        },
+        {
+          "weekday": "Ceturtdiena",
+          "startTime": "16:30",
+          "endTime": "17:50"
+        }
+      ],
+      "contact": [],
+      "sourceUrl": "https://www.rjtc.lv/wp-content/uploads/2026/12/Bauskas-iela-1.12.2026.pdf",
+      "verifiedAt": "2026-12-01",
+      "active": true
+    },
+    {
+      "name": "Cita ķīmija",
+      "group": "1.3.gr.",
+      "category": "Other",
+      "institution": "Rīgas Jauniešu tehniskais centrs",
+      "teacher": "Helēna Fučadži",
+      "address": "Bauskas iela 88, Rīga",
+      "room": "305.kab.",
+      "minimumAge": 12,
+      "maximumAge": 18,
+      "price": null,
+      "pricePeriod": null,
+      "schedules": [
+        {
+          "weekday": "Otrdiena",
+          "startTime": "18:00",
+          "endTime": "19:20"
+        },
+        {
+          "weekday": "Ceturtdiena",
+          "startTime": "18:00",
+          "endTime": "19:20"
+        }
+      ],
+      "contact": [],
+      "sourceUrl": "https://www.rjtc.lv/wp-content/uploads/2026/12/Bauskas-iela-1.12.2026.pdf",
+      "verifiedAt": "2026-12-01",
+      "active": true
+    },
+    {
+      "name": "Lakross, interkross",
+      "group": "1.1.gr.",
+      "category": "Other",
+      "institution": "Rīgas Jauniešu tehniskais centrs",
+      "teacher": "Roberts Treibergs",
+      "address": "Bauskas iela 88, Rīga",
+      "room": "Sporta zāle, stadions,",
+      "minimumAge": 5,
+      "maximumAge": 7,
+      "price": null,
+      "pricePeriod": null,
+      "schedules": [
+        {
+          "weekday": "Otrdiena",
+          "startTime": "19:15",
+          "endTime": "20:15"
+        },
+        {
+          "weekday": "Ceturtdiena",
+          "startTime": "19:15",
+          "endTime": "20:15"
+        }
+      ],
+      "contact": [],
+      "sourceUrl": "https://www.rjtc.lv/wp-content/uploads/2026/12/Bauskas-iela-1.12.2026.pdf",
+      "verifiedAt": "2026-12-01",
+      "active": true
+    },
+    {
+      "name": "Lakross, interkross",
+      "group": "1.2.gr.",
+      "category": "Other",
+      "institution": "Rīgas Jauniešu tehniskais centrs",
+      "teacher": "Roberts Treibergs",
+      "address": "Bauskas iela 88, Rīga",
+      "room": "Sporta zāle, stadions,",
+      "minimumAge": 8,
+      "maximumAge": 12,
+      "price": null,
+      "pricePeriod": null,
+      "schedules": [
+        {
+          "weekday": "Otrdiena",
+          "startTime": "17:00",
+          "endTime": "18:00"
+        },
+        {
+          "weekday": "Ceturtdiena",
+          "startTime": "17:00",
+          "endTime": "18:00"
+        }
+      ],
+      "contact": [],
+      "sourceUrl": "https://www.rjtc.lv/wp-content/uploads/2026/12/Bauskas-iela-1.12.2026.pdf",
+      "verifiedAt": "2026-12-01",
+      "active": true
+    },
+    {
+      "name": "Lakross, interkross",
+      "group": "1.3.gr.",
+      "category": "Other",
+      "institution": "Rīgas Jauniešu tehniskais centrs",
+      "teacher": "Roberts Treibergs",
+      "address": "Bauskas iela 88, Rīga",
+      "room": "Sporta zāle, stadions,",
+      "minimumAge": 13,
+      "maximumAge": 15,
+      "price": null,
+      "pricePeriod": null,
+      "schedules": [
+        {
+          "weekday": "Otrdiena",
+          "startTime": "18:10",
+          "endTime": "19:10"
+        },
+        {
+          "weekday": "Ceturtdiena",
+          "startTime": "18:10",
+          "endTime": "19:10"
+        }
+      ],
+      "contact": [],
+      "sourceUrl": "https://www.rjtc.lv/wp-content/uploads/2026/12/Bauskas-iela-1.12.2026.pdf",
+      "verifiedAt": "2026-12-01",
+      "active": true
+    },
+    {
+      "name": "Lakross, interkross",
+      "group": "2.1.gr.",
+      "category": "Other",
+      "institution": "Rīgas Jauniešu tehniskais centrs",
+      "teacher": "Roberts Treibergs",
+      "address": "Bauskas iela 88, Rīga",
+      "room": "Sporta zāle, stadions,",
+      "minimumAge": 16,
+      "maximumAge": 25,
+      "price": null,
+      "pricePeriod": null,
+      "schedules": [],
+      "contact": [],
+      "sourceUrl": "https://www.rjtc.lv/wp-content/uploads/2026/12/Bauskas-iela-1.12.2026.pdf",
+      "verifiedAt": "2026-12-01",
+      "active": true
+    },
+    {
+      "name": "Lakross, interkross",
+      "group": "1.1.gr.",
+      "category": "Other",
+      "institution": "Rīgas Jauniešu tehniskais centrs",
+      "teacher": "Valērija Bernāne",
+      "address": "Bauskas iela 88, Rīga",
+      "room": "Sporta zāle, stadions,",
+      "minimumAge": 8,
+      "maximumAge": 25,
+      "price": null,
+      "pricePeriod": null,
+      "schedules": [
+        {
+          "weekday": "Trešdiena",
+          "startTime": "19:30",
+          "endTime": "20:50"
+        },
+        {
+          "weekday": "Piektdiena",
+          "startTime": "17:30",
+          "endTime": "18:50"
+        }
+      ],
+      "contact": [],
+      "sourceUrl": "https://www.rjtc.lv/wp-content/uploads/2026/12/Bauskas-iela-1.12.2026.pdf",
+      "verifiedAt": "2026-12-01",
+      "active": true
+    },
+    {
+      "name": "Florbols",
+      "group": "3.1.gr.",
+      "category": "Other",
+      "institution": "Rīgas Jauniešu tehniskais centrs",
+      "teacher": "Santa Muceniece",
+      "address": "Bauskas iela 88, Rīga",
+      "room": "Sporta zāle, trenažieru zāle",
+      "minimumAge": 16,
+      "maximumAge": 25,
+      "price": null,
+      "pricePeriod": null,
+      "schedules": [
+        {
+          "weekday": "Pirmdiena",
+          "startTime": "18:30",
+          "endTime": "19:50"
+        },
+        {
+          "weekday": "Trešdiena",
+          "startTime": "18:20",
+          "endTime": "19:40"
+        }
+      ],
+      "contact": [
+        "smuceniece@edu.riga.lv",
+        "26126388"
+      ],
+      "sourceUrl": "https://www.rjtc.lv/wp-content/uploads/2026/12/Bauskas-iela-1.12.2026.pdf",
+      "verifiedAt": "2026-12-01",
+      "active": true
+    },
+    {
+      "name": "Florbols",
+      "group": "1.1.gr.",
+      "category": "Other",
+      "institution": "Rīgas Jauniešu tehniskais centrs",
+      "teacher": "Kristens Rubenis",
+      "address": "Bauskas iela 88, Rīga",
+      "room": "Sporta zāle, trenažieru zāle",
+      "minimumAge": 7,
+      "maximumAge": 10,
+      "price": null,
+      "pricePeriod": null,
+      "schedules": [
+        {
+          "weekday": "Pirmdiena",
+          "startTime": "16:30",
+          "endTime": "17:50"
+        },
+        {
+          "weekday": "Piektdiena",
+          "startTime": "16:00",
+          "endTime": "17:20"
+        }
+      ],
+      "contact": [],
+      "sourceUrl": "https://www.rjtc.lv/wp-content/uploads/2026/12/Bauskas-iela-1.12.2026.pdf",
+      "verifiedAt": "2026-12-01",
+      "active": true
+    },
+    {
+      "name": "Florbols",
+      "group": "2.1.gr.",
+      "category": "Other",
+      "institution": "Rīgas Jauniešu tehniskais centrs",
+      "teacher": "Kristens Rubenis",
+      "address": "Bauskas iela 88, Rīga",
+      "room": "Sporta zāle, trenažieru zāle",
+      "minimumAge": 11,
+      "maximumAge": 13,
+      "price": null,
+      "pricePeriod": null,
+      "schedules": [
+        {
+          "weekday": "Pirmdiena",
+          "startTime": "15:00",
+          "endTime": "16:20"
+        },
+        {
+          "weekday": "Piektdiena",
+          "startTime": "14:30",
+          "endTime": "15:50"
+        }
+      ],
+      "contact": [],
+      "sourceUrl": "https://www.rjtc.lv/wp-content/uploads/2026/12/Bauskas-iela-1.12.2026.pdf",
+      "verifiedAt": "2026-12-01",
+      "active": true
+    },
+    {
+      "name": "Florbols",
+      "group": "2.2.gr.",
+      "category": "Other",
+      "institution": "Rīgas Jauniešu tehniskais centrs",
+      "teacher": "Kristens Rubenis",
+      "address": "Bauskas iela 88, Rīga",
+      "room": "Sporta zāle, trenažieru zāle",
+      "minimumAge": 6,
+      "maximumAge": 10,
+      "price": null,
+      "pricePeriod": null,
+      "schedules": [
+        {
+          "weekday": "Pirmdiena",
+          "startTime": "17:50",
+          "endTime": "18:30"
+        },
+        {
+          "weekday": "Trešdiena",
+          "startTime": "15:00",
+          "endTime": "16:40"
+        },
+        {
+          "weekday": "Ceturtdiena",
+          "startTime": "20:30",
+          "endTime": "21:10"
+        }
+      ],
+      "contact": [],
+      "sourceUrl": "https://www.rjtc.lv/wp-content/uploads/2026/12/Bauskas-iela-1.12.2026.pdf",
+      "verifiedAt": "2026-12-01",
+      "active": true
+    },
+    {
+      "name": "Florbols",
+      "group": "3.1.gr.",
+      "category": "Other",
+      "institution": "Rīgas Jauniešu tehniskais centrs",
+      "teacher": "Kristens Rubenis",
+      "address": "Bauskas iela 88, Rīga",
+      "room": "Sporta zāle, trenažieru zāle",
+      "minimumAge": 11,
+      "maximumAge": 15,
+      "price": null,
+      "pricePeriod": null,
+      "schedules": [
+        {
+          "weekday": "Otrdiena",
+          "startTime": "19:00",
+          "endTime": "21:00"
+        },
+        {
+          "weekday": "Trešdiena",
+          "startTime": "16:50",
+          "endTime": "18:10"
+        }
+      ],
+      "contact": [],
+      "sourceUrl": "https://www.rjtc.lv/wp-content/uploads/2026/12/Bauskas-iela-1.12.2026.pdf",
+      "verifiedAt": "2026-12-01",
+      "active": true
+    },
+    {
+      "name": "Šahs",
+      "group": "1.1.gr.",
+      "category": "Other",
+      "institution": "Rīgas Jauniešu tehniskais centrs",
+      "teacher": "Aleksejs Pakula",
+      "address": "Bauskas iela 88, Rīga",
+      "room": "307.kab.",
+      "minimumAge": null,
+      "maximumAge": null,
+      "price": null,
+      "pricePeriod": null,
+      "schedules": [
+        {
+          "weekday": "Pirmdiena",
+          "startTime": "17:00",
+          "endTime": "18:00"
+        },
+        {
+          "weekday": "Trešdiena",
+          "startTime": "17:00",
+          "endTime": "18:00"
+        }
+      ],
+      "contact": [],
+      "sourceUrl": "https://www.rjtc.lv/wp-content/uploads/2026/12/Bauskas-iela-1.12.2026.pdf",
+      "verifiedAt": "2026-12-01",
+      "active": true
+    },
+    {
+      "name": "Šahs",
+      "group": "1.2.gr.",
+      "category": "Other",
+      "institution": "Rīgas Jauniešu tehniskais centrs",
+      "teacher": "Aleksejs Pakula",
+      "address": "Bauskas iela 88, Rīga",
+      "room": "307.kab.",
+      "minimumAge": 7,
+      "maximumAge": 25,
+      "price": null,
+      "pricePeriod": null,
+      "schedules": [
+        {
+          "weekday": "Pirmdiena",
+          "startTime": "18:10",
+          "endTime": "19:30"
+        },
+        {
+          "weekday": "Trešdiena",
+          "startTime": "18:10",
+          "endTime": "19:30"
+        }
+      ],
+      "contact": [],
+      "sourceUrl": "https://www.rjtc.lv/wp-content/uploads/2026/12/Bauskas-iela-1.12.2026.pdf",
+      "verifiedAt": "2026-12-01",
+      "active": true
+    },
+    {
+      "name": "Šahs",
+      "group": "2.1.gr.",
+      "category": "Other",
+      "institution": "Rīgas Jauniešu tehniskais centrs",
+      "teacher": "Aleksejs Pakula",
+      "address": "Bauskas iela 88, Rīga",
+      "room": "307.kab.",
+      "minimumAge": 7,
+      "maximumAge": 25,
+      "price": null,
+      "pricePeriod": null,
+      "schedules": [
+        {
+          "weekday": "Pirmdiena",
+          "startTime": "19:40",
+          "endTime": "21:00"
+        },
+        {
+          "weekday": "Trešdiena",
+          "startTime": "19:40",
+          "endTime": "21:40"
+        }
+      ],
+      "contact": [],
+      "sourceUrl": "https://www.rjtc.lv/wp-content/uploads/2026/12/Bauskas-iela-1.12.2026.pdf",
+      "verifiedAt": "2026-12-01",
+      "active": true
+    },
+    {
+      "name": "Šahs",
+      "group": "1.1.gr.",
+      "category": "Other",
+      "institution": "Rīgas Jauniešu tehniskais centrs",
+      "teacher": "Nellija Maklakova",
+      "address": "Bauskas iela 88, Rīga",
+      "room": "307.kab.",
+      "minimumAge": null,
+      "maximumAge": null,
+      "price": null,
+      "pricePeriod": null,
+      "schedules": [
+        {
+          "weekday": "Sestdiena",
+          "startTime": "9:00",
+          "endTime": "10:05"
+        }
+      ],
+      "contact": [],
+      "sourceUrl": "https://www.rjtc.lv/wp-content/uploads/2026/12/Bauskas-iela-1.12.2026.pdf",
+      "verifiedAt": "2026-12-01",
+      "active": true
+    },
+    {
+      "name": "Šahs",
+      "group": "1.2.gr.",
+      "category": "Other",
+      "institution": "Rīgas Jauniešu tehniskais centrs",
+      "teacher": "Nellija Maklakova",
+      "address": "Bauskas iela 88, Rīga",
+      "room": "307.kab.",
+      "minimumAge": null,
+      "maximumAge": null,
+      "price": null,
+      "pricePeriod": null,
+      "schedules": [
+        {
+          "weekday": "Sestdiena",
+          "startTime": "10:15",
+          "endTime": "12:25"
+        }
+      ],
+      "contact": [],
+      "sourceUrl": "https://www.rjtc.lv/wp-content/uploads/2026/12/Bauskas-iela-1.12.2026.pdf",
+      "verifiedAt": "2026-12-01",
+      "active": true
+    },
+    {
+      "name": "Šahs",
+      "group": "1.3.gr.",
+      "category": "Other",
+      "institution": "Rīgas Jauniešu tehniskais centrs",
+      "teacher": "Nellija Maklakova",
+      "address": "Bauskas iela 88, Rīga",
+      "room": "307.kab.",
+      "minimumAge": null,
+      "maximumAge": null,
+      "price": null,
+      "pricePeriod": null,
+      "schedules": [
+        {
+          "weekday": "Sestdiena",
+          "startTime": "12:30",
+          "endTime": "14:30"
+        }
+      ],
+      "contact": [],
+      "sourceUrl": "https://www.rjtc.lv/wp-content/uploads/2026/12/Bauskas-iela-1.12.2026.pdf",
+      "verifiedAt": "2026-12-01",
+      "active": true
+    },
+    {
+      "name": "Taekvondo",
+      "group": "1.1.gr.",
+      "category": "Other",
+      "institution": "Rīgas Jauniešu tehniskais centrs",
+      "teacher": "Sandris Radziņš",
+      "address": "Bauskas iela 88, Rīga",
+      "room": "Taekvondo zāle, aktu zāle, RJTC stadions",
+      "minimumAge": 6,
+      "maximumAge": 10,
+      "price": null,
+      "pricePeriod": null,
+      "schedules": [
+        {
+          "weekday": "Otrdiena",
+          "startTime": "17:30",
+          "endTime": "18:30"
+        },
+        {
+          "weekday": "Ceturtdiena",
+          "startTime": "17:30",
+          "endTime": "18:30"
+        }
+      ],
+      "contact": [],
+      "sourceUrl": "https://www.rjtc.lv/wp-content/uploads/2026/12/Bauskas-iela-1.12.2026.pdf",
+      "verifiedAt": "2026-12-01",
+      "active": true
+    },
+    {
+      "name": "Taekvondo",
+      "group": "2.1.gr.",
+      "category": "Other",
+      "institution": "Rīgas Jauniešu tehniskais centrs",
+      "teacher": "Sandris Radziņš",
+      "address": "Bauskas iela 88, Rīga",
+      "room": "Taekvondo zāle, aktu zāle, RJTC stadions",
+      "minimumAge": 9,
+      "maximumAge": 12,
+      "price": null,
+      "pricePeriod": null,
+      "schedules": [
+        {
+          "weekday": "Otrdiena",
+          "startTime": "16:00",
+          "endTime": "17:20"
+        },
+        {
+          "weekday": "Piektdiena",
+          "startTime": "17:00",
+          "endTime": "18:20"
+        }
+      ],
+      "contact": [],
+      "sourceUrl": "https://www.rjtc.lv/wp-content/uploads/2026/12/Bauskas-iela-1.12.2026.pdf",
+      "verifiedAt": "2026-12-01",
+      "active": true
+    },
+    {
+      "name": "Taekvondo",
+      "group": "3.1.gr.",
+      "category": "Other",
+      "institution": "Rīgas Jauniešu tehniskais centrs",
+      "teacher": "Sandris Radziņš",
+      "address": "Bauskas iela 88, Rīga",
+      "room": "Taekvondo zāle, aktu zāle, RJTC stadions",
+      "minimumAge": 10,
+      "maximumAge": 25,
+      "price": null,
+      "pricePeriod": null,
+      "schedules": [
+        {
+          "weekday": "Otrdiena",
+          "startTime": "18:40",
+          "endTime": "19:50"
+        },
+        {
+          "weekday": "Piektdiena",
+          "startTime": "18:30",
+          "endTime": "19:50"
+        }
+      ],
+      "contact": [],
+      "sourceUrl": "https://www.rjtc.lv/wp-content/uploads/2026/12/Bauskas-iela-1.12.2026.pdf",
+      "verifiedAt": "2026-12-01",
+      "active": true
+    },
+    {
+      "name": "Taekvondo",
+      "group": "1.1.gr.",
+      "category": "Other",
+      "institution": "Rīgas Jauniešu tehniskais centrs",
+      "teacher": "Sabīne Sudraba - Matereva",
+      "address": "Bauskas iela 88, Rīga",
+      "room": "Taekvondo zāle, aktu zāle, RJTC stadions",
+      "minimumAge": 7,
+      "maximumAge": 12,
+      "price": null,
+      "pricePeriod": null,
+      "schedules": [
+        {
+          "weekday": "Pirmdiena",
+          "startTime": "17:00",
+          "endTime": "18:20"
+        },
+        {
+          "weekday": "Trešdiena",
+          "startTime": "17:00",
+          "endTime": "18:20"
+        }
+      ],
+      "contact": [],
+      "sourceUrl": "https://www.rjtc.lv/wp-content/uploads/2026/12/Bauskas-iela-1.12.2026.pdf",
+      "verifiedAt": "2026-12-01",
+      "active": true
+    },
+    {
+      "name": "Taekvondo",
+      "group": "1.2.gr.",
+      "category": "Other",
+      "institution": "Rīgas Jauniešu tehniskais centrs",
+      "teacher": "Sabīne Sudraba - Matereva",
+      "address": "Bauskas iela 88, Rīga",
+      "room": "Taekvondo zāle, aktu zāle, RJTC stadions",
+      "minimumAge": 5,
+      "maximumAge": 6,
+      "price": null,
+      "pricePeriod": null,
+      "schedules": [
+        {
+          "weekday": "Otrdiena",
+          "startTime": "17:00",
+          "endTime": "18:00"
+        },
+        {
+          "weekday": "Ceturtdiena",
+          "startTime": "17:00",
+          "endTime": "18:00"
+        }
+      ],
+      "contact": [
+        "ssudraba@edu.riga.lv"
+      ],
+      "sourceUrl": "https://www.rjtc.lv/wp-content/uploads/2026/12/Bauskas-iela-1.12.2026.pdf",
+      "verifiedAt": "2026-12-01",
+      "active": true
+    },
+    {
+      "name": "Taekvondo",
+      "group": "1.3.gr.",
+      "category": "Other",
+      "institution": "Rīgas Jauniešu tehniskais centrs",
+      "teacher": "Sabīne Sudraba - Matereva",
+      "address": "Bauskas iela 88, Rīga",
+      "room": "Taekvondo zāle, aktu zāle, RJTC stadions",
+      "minimumAge": 7,
+      "maximumAge": 12,
+      "price": null,
+      "pricePeriod": null,
+      "schedules": [
+        {
+          "weekday": "Otrdiena",
+          "startTime": "18:00",
+          "endTime": "19:20"
+        },
+        {
+          "weekday": "Ceturtdiena",
+          "startTime": "18:00",
+          "endTime": "19:20"
+        }
+      ],
+      "contact": [],
+      "sourceUrl": "https://www.rjtc.lv/wp-content/uploads/2026/12/Bauskas-iela-1.12.2026.pdf",
+      "verifiedAt": "2026-12-01",
+      "active": true
+    },
+    {
+      "name": "Taekvondo",
+      "group": "1.4.gr.",
+      "category": "Other",
+      "institution": "Rīgas Jauniešu tehniskais centrs",
+      "teacher": "Sabīne Sudraba - Matereva",
+      "address": "Bauskas iela 88, Rīga",
+      "room": "Taekvondo zāle, aktu zāle, RJTC stadions",
+      "minimumAge": 13,
+      "maximumAge": 25,
+      "price": null,
+      "pricePeriod": null,
+      "schedules": [
+        {
+          "weekday": "Otrdiena",
+          "startTime": "19:20",
+          "endTime": "20:40"
+        },
+        {
+          "weekday": "Ceturtdiena",
+          "startTime": "19:20",
+          "endTime": "20:40"
+        }
+      ],
+      "contact": [
+        "ssudraba@edu.riga.lv"
+      ],
+      "sourceUrl": "https://www.rjtc.lv/wp-content/uploads/2026/12/Bauskas-iela-1.12.2026.pdf",
+      "verifiedAt": "2026-12-01",
+      "active": true
+    },
+    {
+      "name": "Vispusīgā fiziskā sagatavotība",
+      "group": "1.1.gr.",
+      "category": "Sports",
+      "institution": "Rīgas Jauniešu tehniskais centrs",
+      "teacher": "Ieva Meldere",
+      "address": "Bauskas iela 88, Rīga",
+      "room": "Sporta zāle, trenažieru zāle, sporta laukums, vingr. laukums",
+      "minimumAge": 7,
+      "maximumAge": 12,
+      "price": null,
+      "pricePeriod": null,
+      "schedules": [
+        {
+          "weekday": "Pirmdiena",
+          "startTime": "15:00",
+          "endTime": "16:20"
+        },
+        {
+          "weekday": "Trešdiena",
+          "startTime": "15:00",
+          "endTime": "16:20"
+        }
+      ],
+      "contact": [
+        "imeldere12@edu.riga.lv"
+      ],
+      "sourceUrl": "https://www.rjtc.lv/wp-content/uploads/2026/12/Bauskas-iela-1.12.2026.pdf",
+      "verifiedAt": "2026-12-01",
+      "active": true
+    },
+    {
+      "name": "Vispusīgā fiziskā sagatavotība",
+      "group": "1.2.gr.",
+      "category": "Sports",
+      "institution": "Rīgas Jauniešu tehniskais centrs",
+      "teacher": "Ieva Meldere",
+      "address": "Bauskas iela 88, Rīga",
+      "room": "Sporta zāle, trenažieru zāle, sporta laukums, vingr. laukums",
+      "minimumAge": 13,
+      "maximumAge": 15,
+      "price": null,
+      "pricePeriod": null,
+      "schedules": [
+        {
+          "weekday": "Pirmdiena",
+          "startTime": "16:40",
+          "endTime": "18:00"
+        },
+        {
+          "weekday": "Trešdiena",
+          "startTime": "16:40",
+          "endTime": "18:00"
+        }
+      ],
+      "contact": [
+        "imeldere12@edu.riga.lv"
+      ],
+      "sourceUrl": "https://www.rjtc.lv/wp-content/uploads/2026/12/Bauskas-iela-1.12.2026.pdf",
+      "verifiedAt": "2026-12-01",
+      "active": true
+    },
+    {
+      "name": "Vispusīgā fiziskā sagatavotība",
+      "group": "1.3.gr.",
+      "category": "Sports",
+      "institution": "Rīgas Jauniešu tehniskais centrs",
+      "teacher": "Ieva Meldere",
+      "address": "Bauskas iela 88, Rīga",
+      "room": "Sporta zāle, trenažieru zāle, sporta laukums, vingr. laukums",
+      "minimumAge": 16,
+      "maximumAge": 25,
+      "price": null,
+      "pricePeriod": null,
+      "schedules": [
+        {
+          "weekday": "Pirmdiena",
+          "startTime": "18:20",
+          "endTime": "19:40"
+        },
+        {
+          "weekday": "Trešdiena",
+          "startTime": "18:20",
+          "endTime": "19:40"
+        }
+      ],
+      "contact": [
+        "imeldere12@edu.riga.lv"
+      ],
+      "sourceUrl": "https://www.rjtc.lv/wp-content/uploads/2026/12/Bauskas-iela-1.12.2026.pdf",
+      "verifiedAt": "2026-12-01",
+      "active": true
+    },
+    {
+      "name": "Pirmsskolas tautas deju kolektīvs ''Saulīte''",
+      "group": "1.1.gr.",
+      "category": "Dance",
+      "institution": "Rīgas Jauniešu tehniskais centrs",
+      "teacher": "Uva Eglīte",
+      "address": "Bauskas iela 88, Rīga",
+      "room": "306.kab.",
+      "minimumAge": 3,
+      "maximumAge": 7,
+      "price": null,
+      "pricePeriod": null,
+      "schedules": [
+        {
+          "weekday": "Pirmdiena",
+          "startTime": "17:00",
+          "endTime": "18:00"
+        },
+        {
+          "weekday": "Otrdiena",
+          "startTime": "17:00",
+          "endTime": "18:00"
+        }
+      ],
+      "contact": [
+        "ueglite4@edu.riga.lv"
+      ],
+      "sourceUrl": "https://www.rjtc.lv/wp-content/uploads/2026/12/Bauskas-iela-1.12.2026.pdf",
+      "verifiedAt": "2026-12-01",
+      "active": true
+    },
+    {
+      "name": "Pirmsskolas tautas deju kolektīvs ''Saulīte''",
+      "group": "1.2.gr.",
+      "category": "Dance",
+      "institution": "Rīgas Jauniešu tehniskais centrs",
+      "teacher": "Uva Eglīte",
+      "address": "Bauskas iela 88, Rīga",
+      "room": "306.kab.",
+      "minimumAge": 3,
+      "maximumAge": 7,
+      "price": null,
+      "pricePeriod": null,
+      "schedules": [
+        {
+          "weekday": "Pirmdiena",
+          "startTime": "18:10",
+          "endTime": "19:10"
+        },
+        {
+          "weekday": "Otrdiena",
+          "startTime": "18:10",
+          "endTime": "19:10"
+        }
+      ],
+      "contact": [],
+      "sourceUrl": "https://www.rjtc.lv/wp-content/uploads/2026/12/Bauskas-iela-1.12.2026.pdf",
+      "verifiedAt": "2026-12-01",
+      "active": true
+    },
+    {
+      "name": "Pirmsskolas tautas deju kolektīvs ''Saulīte''",
+      "group": "1.3.gr.",
+      "category": "Dance",
+      "institution": "Rīgas Jauniešu tehniskais centrs",
+      "teacher": "Uva Eglīte",
+      "address": "Bauskas iela 88, Rīga",
+      "room": "306.kab.",
+      "minimumAge": 3,
+      "maximumAge": 7,
+      "price": null,
+      "pricePeriod": null,
+      "schedules": [
+        {
+          "weekday": "Otrdiena",
+          "startTime": "19:20",
+          "endTime": "20:20"
+        },
+        {
+          "weekday": "Ceturtdiena",
+          "startTime": "17:00",
+          "endTime": "18:00"
+        }
+      ],
+      "contact": [],
+      "sourceUrl": "https://www.rjtc.lv/wp-content/uploads/2026/12/Bauskas-iela-1.12.2026.pdf",
+      "verifiedAt": "2026-12-01",
+      "active": true
+    },
+    {
+      "name": "Pirmsskolas tautas deju kolektīvs ''Saulīte''",
+      "group": "1.4.gr.",
+      "category": "Dance",
+      "institution": "Rīgas Jauniešu tehniskais centrs",
+      "teacher": "Uva Eglīte",
+      "address": "Bauskas iela 88, Rīga",
+      "room": "306.kab.",
+      "minimumAge": null,
+      "maximumAge": null,
+      "price": null,
+      "pricePeriod": null,
+      "schedules": [
+        {
+          "weekday": "Otrdiena",
+          "startTime": "15:50",
+          "endTime": "16:50"
+        },
+        {
+          "weekday": "Ceturtdiena",
+          "startTime": "15:50",
+          "endTime": "16:50"
+        }
+      ],
+      "contact": [],
+      "sourceUrl": "https://www.rjtc.lv/wp-content/uploads/2026/12/Bauskas-iela-1.12.2026.pdf",
+      "verifiedAt": "2026-12-01",
+      "active": true
+    },
+    {
+      "name": "Netradicionālie rokdarbi",
+      "group": "1.1.gr.",
+      "category": "Other",
+      "institution": "Rīgas Jauniešu tehniskais centrs",
+      "teacher": "Dace Gaile",
+      "address": "Bauskas iela 88, Rīga",
+      "room": "304.kab.",
+      "minimumAge": 5,
+      "maximumAge": 18,
+      "price": null,
+      "pricePeriod": null,
+      "schedules": [
+        {
+          "weekday": "Otrdiena",
+          "startTime": "17:15",
+          "endTime": "18:35"
+        },
+        {
+          "weekday": "Ceturtdiena",
+          "startTime": "17:15",
+          "endTime": "18:35"
+        }
+      ],
+      "contact": [
+        "dgaile@edu.riga.lv"
+      ],
+      "sourceUrl": "https://www.rjtc.lv/wp-content/uploads/2026/12/Bauskas-iela-1.12.2026.pdf",
+      "verifiedAt": "2026-12-01",
+      "active": true
+    },
+    {
+      "name": "Netradicionālie rokdarbi",
+      "group": "1.2.gr.",
+      "category": "Other",
+      "institution": "Rīgas Jauniešu tehniskais centrs",
+      "teacher": "Dace Gaile",
+      "address": "Bauskas iela 88, Rīga",
+      "room": "304.kab.",
+      "minimumAge": 5,
+      "maximumAge": 18,
+      "price": null,
+      "pricePeriod": null,
+      "schedules": [
+        {
+          "weekday": "Otrdiena",
+          "startTime": "18:45",
+          "endTime": "20:05"
+        },
+        {
+          "weekday": "Ceturtdiena",
+          "startTime": "18:45",
+          "endTime": "20:05"
+        }
+      ],
+      "contact": [],
+      "sourceUrl": "https://www.rjtc.lv/wp-content/uploads/2026/12/Bauskas-iela-1.12.2026.pdf",
+      "verifiedAt": "2026-12-01",
+      "active": true
+    },
+    {
+      "name": "Netradicionālie rokdarbi",
+      "group": "2.1.gr.",
+      "category": "Other",
+      "institution": "Rīgas Jauniešu tehniskais centrs",
+      "teacher": "Dace Gaile",
+      "address": "Bauskas iela 88, Rīga",
+      "room": "304.kab.",
+      "minimumAge": 5,
+      "maximumAge": 18,
+      "price": null,
+      "pricePeriod": null,
+      "schedules": [
+        {
+          "weekday": "Otrdiena",
+          "startTime": "15:00",
+          "endTime": "17:10"
+        },
+        {
+          "weekday": "Ceturtdiena",
+          "startTime": "15:00",
+          "endTime": "17:10"
+        }
+      ],
+      "contact": [],
+      "sourceUrl": "https://www.rjtc.lv/wp-content/uploads/2026/12/Bauskas-iela-1.12.2026.pdf",
+      "verifiedAt": "2026-12-01",
+      "active": true
+    },
+    {
+      "name": "Zīmēšana, gleznošana",
+      "group": "1.1.gr.",
+      "category": "Art and creativity",
+      "institution": "Rīgas Jauniešu tehniskais centrs",
+      "teacher": "Anita Zīverte",
+      "address": "Bauskas iela 88, Rīga",
+      "room": "401.kab.",
+      "minimumAge": 4,
+      "maximumAge": 6,
+      "price": null,
+      "pricePeriod": null,
+      "schedules": [
+        {
+          "weekday": "Ceturtdiena",
+          "startTime": "18:40",
+          "endTime": "20:10"
+        }
+      ],
+      "contact": [
+        "aziverte@edu.riga.lv"
+      ],
+      "sourceUrl": "https://www.rjtc.lv/wp-content/uploads/2026/12/Bauskas-iela-1.12.2026.pdf",
+      "verifiedAt": "2026-12-01",
+      "active": true
+    },
+    {
+      "name": "Zīmēšana, gleznošana",
+      "group": "2.1.gr.",
+      "category": "Art and creativity",
+      "institution": "Rīgas Jauniešu tehniskais centrs",
+      "teacher": "Anita Zīverte",
+      "address": "Bauskas iela 88, Rīga",
+      "room": "401.kab.",
+      "minimumAge": 7,
+      "maximumAge": 18,
+      "price": null,
+      "pricePeriod": null,
+      "schedules": [
+        {
+          "weekday": "Trešdiena",
+          "startTime": "16:55",
+          "endTime": "18:15"
+        },
+        {
+          "weekday": "Ceturtdiena",
+          "startTime": "15:00",
+          "endTime": "17:00"
+        }
+      ],
+      "contact": [
+        "aziverte@edu.riga.lv"
+      ],
+      "sourceUrl": "https://www.rjtc.lv/wp-content/uploads/2026/12/Bauskas-iela-1.12.2026.pdf",
+      "verifiedAt": "2026-12-01",
+      "active": true
+    },
+    {
+      "name": "Zīmēšana, gleznošana",
+      "group": "2.2.gr.",
+      "category": "Art and creativity",
+      "institution": "Rīgas Jauniešu tehniskais centrs",
+      "teacher": "Anita Zīverte",
+      "address": "Bauskas iela 88, Rīga",
+      "room": "401.kab.",
+      "minimumAge": 7,
+      "maximumAge": 18,
+      "price": null,
+      "pricePeriod": null,
+      "schedules": [
+        {
+          "weekday": "Trešdiena",
+          "startTime": "14:50",
+          "endTime": "16:50"
+        },
+        {
+          "weekday": "Piektdiena",
+          "startTime": "15:00",
+          "endTime": "17:00"
+        }
+      ],
+      "contact": [
+        "aziverte@edu.riga.lv"
+      ],
+      "sourceUrl": "https://www.rjtc.lv/wp-content/uploads/2026/12/Bauskas-iela-1.12.2026.pdf",
+      "verifiedAt": "2026-12-01",
+      "active": true
+    },
+    {
+      "name": "Konstruēšanas dizaina darbnīca - rotaļlietas",
+      "group": "1.1.gr.",
+      "category": "Engineering and technology",
+      "institution": "Rīgas Jauniešu tehniskais centrs",
+      "teacher": "Anita Zīverte",
+      "address": "Bauskas iela 88, Rīga",
+      "room": "401.kab.",
+      "minimumAge": 4,
+      "maximumAge": 6,
+      "price": null,
+      "pricePeriod": null,
+      "schedules": [
+        {
+          "weekday": "Trešdiena",
+          "startTime": "18:20",
+          "endTime": "19:20"
+        },
+        {
+          "weekday": "Piektdiena",
+          "startTime": "17:10",
+          "endTime": "18:10"
+        }
+      ],
+      "contact": [
+        "aziverte@edu.riga.lv"
+      ],
+      "sourceUrl": "https://www.rjtc.lv/wp-content/uploads/2026/12/Bauskas-iela-1.12.2026.pdf",
+      "verifiedAt": "2026-12-01",
+      "active": true
+    },
+    {
+      "name": "Konstruēšanas dizaina darbnīca - rotaļlietas",
+      "group": "2.1.gr.",
+      "category": "Engineering and technology",
+      "institution": "Rīgas Jauniešu tehniskais centrs",
+      "teacher": "Anita Zīverte",
+      "address": "Bauskas iela 88, Rīga",
+      "room": "401.kab.",
+      "minimumAge": 7,
+      "maximumAge": 18,
+      "price": null,
+      "pricePeriod": null,
+      "schedules": [
+        {
+          "weekday": "Ceturtdiena",
+          "startTime": "17:10",
+          "endTime": "18:30"
+        },
+        {
+          "weekday": "Piektdiena",
+          "startTime": "18:20",
+          "endTime": "19:40"
+        }
+      ],
+      "contact": [],
+      "sourceUrl": "https://www.rjtc.lv/wp-content/uploads/2026/12/Bauskas-iela-1.12.2026.pdf",
+      "verifiedAt": "2026-12-01",
+      "active": true
+    },
+    {
+      "name": "Angļu valoda",
+      "group": "1.1.gr.",
+      "category": "Languages",
+      "institution": "Rīgas Jauniešu tehniskais centrs",
+      "teacher": "Andra Eva Riekstiņa",
+      "address": "Bauskas iela 88, Rīga",
+      "room": "201.kab.",
+      "minimumAge": 4,
+      "maximumAge": 6,
+      "price": null,
+      "pricePeriod": null,
+      "schedules": [
+        {
+          "weekday": "Pirmdiena",
+          "startTime": "19:00",
+          "endTime": "20:00"
+        },
+        {
+          "weekday": "Ceturtdiena",
+          "startTime": "17:50",
+          "endTime": "18:50"
+        }
+      ],
+      "contact": [],
+      "sourceUrl": "https://www.rjtc.lv/wp-content/uploads/2026/12/Bauskas-iela-1.12.2026.pdf",
+      "verifiedAt": "2026-12-01",
+      "active": true
+    },
+    {
+      "name": "Angļu valoda",
+      "group": "1.2.gr.",
+      "category": "Languages",
+      "institution": "Rīgas Jauniešu tehniskais centrs",
+      "teacher": "Andra Eva Riekstiņa",
+      "address": "Bauskas iela 88, Rīga",
+      "room": "201.kab.",
+      "minimumAge": 4,
+      "maximumAge": 6,
+      "price": null,
+      "pricePeriod": null,
+      "schedules": [
+        {
+          "weekday": "Trešdiena",
+          "startTime": "19:00",
+          "endTime": "20:00"
+        },
+        {
+          "weekday": "Ceturtdiena",
+          "startTime": "19:00",
+          "endTime": "20:00"
+        }
+      ],
+      "contact": [],
+      "sourceUrl": "https://www.rjtc.lv/wp-content/uploads/2026/12/Bauskas-iela-1.12.2026.pdf",
+      "verifiedAt": "2026-12-01",
+      "active": true
+    },
+    {
+      "name": "Angļu valoda",
+      "group": "1.3.gr.",
+      "category": "Languages",
+      "institution": "Rīgas Jauniešu tehniskais centrs",
+      "teacher": "Andra Eva Riekstiņa",
+      "address": "Bauskas iela 88, Rīga",
+      "room": "201.kab.",
+      "minimumAge": 7,
+      "maximumAge": 8,
+      "price": null,
+      "pricePeriod": null,
+      "schedules": [
+        {
+          "weekday": "Pirmdiena",
+          "startTime": "16:00",
+          "endTime": "17:20"
+        },
+        {
+          "weekday": "Trešdiena",
+          "startTime": "16:00",
+          "endTime": "17:20"
+        }
+      ],
+      "contact": [],
+      "sourceUrl": "https://www.rjtc.lv/wp-content/uploads/2026/12/Bauskas-iela-1.12.2026.pdf",
+      "verifiedAt": "2026-12-01",
+      "active": true
+    },
+    {
+      "name": "Angļu valoda",
+      "group": "1.4.gr.",
+      "category": "Languages",
+      "institution": "Rīgas Jauniešu tehniskais centrs",
+      "teacher": "Andra Eva Riekstiņa",
+      "address": "Bauskas iela 88, Rīga",
+      "room": "201.kab.",
+      "minimumAge": 9,
+      "maximumAge": 11,
+      "price": null,
+      "pricePeriod": null,
+      "schedules": [
+        {
+          "weekday": "Pirmdiena",
+          "startTime": "17:30",
+          "endTime": "18:50"
+        },
+        {
+          "weekday": "Trešdiena",
+          "startTime": "17:30",
+          "endTime": "18:50"
+        }
+      ],
+      "contact": [],
+      "sourceUrl": "https://www.rjtc.lv/wp-content/uploads/2026/12/Bauskas-iela-1.12.2026.pdf",
+      "verifiedAt": "2026-12-01",
+      "active": true
+    }
+  ]
+}
