@@ -51,12 +51,12 @@ public static class ActivityTools
             query = query.Where(x => x.Schedules.Any(s => s.Weekday == day));
         }
 
-        var activities = await query
+        var activityEntities = await query
             .OrderBy(x => x.Name)
             .ThenBy(x => x.GroupName)
             .Take(limit)
-            .Select(x => ActivitySummary.FromEntity(x))
             .ToListAsync(cancellationToken);
+        var activities = activityEntities.Select(x => ActivitySummary.FromEntity(x, null)).ToList();
 
         return activities.Count == 0
             ? JsonSerializer.Serialize(new { message = "Atbilstoši pulciņi netika atrasti.", count = 0 }, JsonOptions)
@@ -72,10 +72,9 @@ public static class ActivityTools
         if (activityId < 1)
             return Error("Pulciņa ID jābūt pozitīvam skaitlim.");
 
-        var activity = await ActiveActivities(db)
-            .Where(x => x.Id == activityId)
-            .Select(x => ActivitySummary.FromEntity(x))
-            .FirstOrDefaultAsync(cancellationToken);
+        var activityEntity = await ActiveActivities(db)
+            .FirstOrDefaultAsync(x => x.Id == activityId, cancellationToken);
+        var activity = activityEntity is null ? null : ActivitySummary.FromEntity(activityEntity);
 
         return activity is null
             ? JsonSerializer.Serialize(new { message = $"Pulciņš ar ID {activityId} nav atrasts." }, JsonOptions)
@@ -120,12 +119,12 @@ public static class ActivityTools
         if (TimeOnly.TryParse(timeAfter, out var earliest))
             query = query.Where(x => x.Schedules.Any(s => s.Weekday == normalizedDay && s.StartTime >= earliest));
 
-        var activities = await query
+        var activityEntities = await query
             .OrderBy(x => x.Name)
             .ThenBy(x => x.GroupName)
             .Take(limit)
-            .Select(x => ActivitySummary.FromEntity(x, normalizedDay))
             .ToListAsync(cancellationToken);
+        var activities = activityEntities.Select(x => ActivitySummary.FromEntity(x, normalizedDay)).ToList();
 
         return activities.Count == 0
             ? JsonSerializer.Serialize(new { message = "Norādītajā dienā un laikā atbilstoši pulciņi netika atrasti.", count = 0 }, JsonOptions)
@@ -146,6 +145,7 @@ public static class ActivityTools
         string Name,
         string? Group,
         string Category,
+        string? Description,
         string Institution,
         string Address,
         string? Room,
@@ -164,6 +164,7 @@ public static class ActivityTools
             activity.Name,
             activity.GroupName,
             activity.Category.Name,
+            activity.Description,
             activity.Institution.Name,
             activity.Institution.Address,
             activity.Room,

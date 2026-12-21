@@ -1,4 +1,5 @@
 using Microsoft.EntityFrameworkCore;
+using ModelContextProtocol.Server;
 using Pulcini.Api.Data;
 
 var builder = WebApplication.CreateBuilder(args);
@@ -10,6 +11,10 @@ builder.Services.AddSwaggerGen();
 builder.Services.AddDbContext<PulciniDbContext>(options =>
     options.UseSqlServer(builder.Configuration.GetConnectionString("PulciniDatabase") ??
         "Server=(localdb)\\mssqllocaldb;Database=PulciniRiga;Trusted_Connection=True;TrustServerCertificate=True"));
+
+builder.Services.AddMcpServer()
+    .WithHttpTransport(options => options.Stateless = true)
+    .WithToolsFromAssembly();
 
 builder.Services.AddCors(options =>
 {
@@ -30,6 +35,7 @@ if (app.Environment.IsDevelopment())
 app.UseCors("PulciniWeb");
 app.UseAuthorization();
 app.MapControllers();
+app.MapMcp("/mcp");
 
 using (var scope = app.Services.CreateScope())
 {

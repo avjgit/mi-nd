@@ -20,7 +20,19 @@ dotnet run --launch-profile http
 ```
 
 API: `http://localhost:5257`  
-Swagger: `http://localhost:5257/swagger`
+Swagger: `http://localhost:5257/swagger`  
+MCP serveris: `http://localhost:5257/mcp`
+
+### MCP rīki
+
+MCP serveris izmanto tos pašus SQL Server datus un nodrošina tikai lasāmas darbības:
+
+- `search_activities` — meklē pulciņus pēc nosaukuma, kategorijas, vecuma un nedēļas dienas.
+- `get_activity_details` — atgriež pilnu pulciņa informāciju pēc ID.
+- `get_categories` — parāda pieejamās kategorijas.
+- `find_activities_by_schedule` — atrod pulciņus pēc dienas, sākuma laika un vecuma.
+
+Vietējai pārbaudei MCP klientam norādiet `http://localhost:5257/mcp`. Lai tam pieslēgtos no ārēja klienta vai cita datora, serveris vispirms jāpublicē internetā ar HTTPS adresi, piemēram, `https://<jūsu-domēns>/mcp`.
 
 2. Palaidiet tīmekļa lietotni PowerShell terminālī:
 
