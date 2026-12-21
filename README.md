@@ -55,3 +55,7 @@ Tīmekļa lietotne: `http://localhost:5173`
 - Sākotnējie dati no RJTC pulciņu saraksta Bauskas ielā 88
 
 Lokālā datubāze: `PulciniRiga` ar SQL Server LocalDB instanci `MSSQLLocalDB`.
+
+## Publicēšana Azure vidē
+
+Izvietošanas arhitektūra, konfigurācija, drošības un datubāzes prasības aprakstītas [Azure izvietošanas rokasgrāmatā](docs/AZURE.md).

@@ -16,10 +16,13 @@ builder.Services.AddMcpServer()
     .WithHttpTransport(options => options.Stateless = true)
     .WithToolsFromAssembly();
 
+var allowedOrigins = builder.Configuration.GetSection("Cors:AllowedOrigins").Get<string[]>() ??
+    ["http://localhost:5173", "https://localhost:5173"];
+
 builder.Services.AddCors(options =>
 {
     options.AddPolicy("PulciniWeb", policy => policy
-        .WithOrigins("http://localhost:5173", "https://localhost:5173")
+        .WithOrigins(allowedOrigins)
         .AllowAnyHeader()
         .AllowAnyMethod());
 });
@@ -36,6 +39,10 @@ app.UseCors("PulciniWeb");
 app.UseAuthorization();
 app.MapControllers();
 app.MapMcp("/mcp");
+app.MapGet("/healthz", async (PulciniDbContext db, CancellationToken cancellationToken) =>
+    await db.Database.CanConnectAsync(cancellationToken)
+        ? Results.Ok(new { status = "ok" })
+        : Results.StatusCode(StatusCodes.Status503ServiceUnavailable));
 
 using (var scope = app.Services.CreateScope())
 {
