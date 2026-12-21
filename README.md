@@ -1,10 +1,10 @@
 # Pulciņi Rīgā
 
-Latvian extracurricular activity MVP built with React, ASP.NET Core and Entity Framework Core.
+Latviešu valodas MVP lietotne interešu izglītības pulciņu meklēšanai. Lietotne izveidota ar React, ASP.NET Core un Entity Framework Core.
 
-## Development
+## Izstrāde
 
-1. Start API:
+1. Palaidiet API:
 
 ```powershell
 cd Pulcini.Api
@@ -14,23 +14,24 @@ dotnet run --launch-profile http
 API: `http://localhost:5257`  
 Swagger: `http://localhost:5257/swagger`
 
-2. Start web app:
+2. Palaidiet tīmekļa lietotni:
 
 ```powershell
 cd Pulcini.Web
 npm run dev
 ```
 
-Web app: `http://localhost:5173`
+Tīmekļa lietotne: `http://localhost:5173`
 
-## Features
+## Funkcionalitāte
 
-- Paginated activity catalogue
-- Search, category, age and weekday filters
-- Activity detail view
-- Add, edit and deactivate activity records
-- Schedule management
-- SQLite persistence for local development
-- Seeded data from the RJTC Bauskas iela 88 timetable
+- Pulciņu saraksts ar lapošanu
+- Meklēšana pēc nosaukuma
+- Filtri pēc kategorijas, vecuma un nedēļas dienas
+- Pulciņa detalizēts skats
+- Pulciņu pievienošana, rediģēšana un deaktivizēšana
+- Nodarbību grafika pārvaldība
+- SQLite datu glabāšana lokālajā izstrādes vidē
+- Sākotnējie dati no RJTC pulciņu saraksta Bauskas ielā 88
 
-The database file is `Pulcini.Api/pulcini.db`.
+Datubāzes fails: `Pulcini.Api/pulcini.db`.
