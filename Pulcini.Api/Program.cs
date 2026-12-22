@@ -139,9 +139,9 @@ app.Run();
 
 static string GetPostgresConnectionString(IConfiguration configuration)
 {
-    var connectionString = configuration.GetConnectionString("PulciniDatabase") ??
-        configuration["DATABASE_URL"] ??
-        throw new InvalidOperationException("Configure ConnectionStrings:PulciniDatabase or DATABASE_URL for PostgreSQL.");
+    var connectionString = configuration["DATABASE_URL"] ??
+        configuration.GetConnectionString("PulciniDatabase") ??
+        throw new InvalidOperationException("Configure DATABASE_URL or ConnectionStrings:PulciniDatabase for PostgreSQL.");
 
     if (!Uri.TryCreate(connectionString, UriKind.Absolute, out var databaseUri) ||
         (databaseUri.Scheme != "postgres" && databaseUri.Scheme != "postgresql"))
