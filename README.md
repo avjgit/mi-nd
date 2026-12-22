@@ -60,6 +60,6 @@ Administratora konts tiek konfigurēts API vides noslēpumos — Entra ID un Azu
 
 ## Dokumentācija
 
-Projekta prezentācija ir [Pulciņi Rīgā noslēguma darba prezentācija](Pulcini_Riga_prezentacija.pptx). Lietotāju darbības ir aprakstītas [lietotāja pamācībā](docs/LIETOTAJA_PAMACIBA.md). Sistēmas arhitektūra, datu modelis, API, MCP rīki, drošība un pārbaudes ir aprakstītas [tehniskajā aprakstā](docs/TEHNISKAIS_APRAKSTS.md).
+Projekta prezentācija ir [Pulciņi Rīgā noslēguma darba prezentācija](Pulcini_Riga_prezentacija.pptx). MI darba gaitā izmantotās uzvednes apkopotas [uzvedņu žurnālā](uzvednes.md). Lietotāju darbības ir aprakstītas [lietotāja pamācībā](docs/LIETOTAJA_PAMACIBA.md). Sistēmas arhitektūra, datu modelis, API, MCP rīki, drošība un pārbaudes ir aprakstītas [tehniskajā aprakstā](docs/TEHNISKAIS_APRAKSTS.md).
 
 Render izvietošanas instrukcijas, Blueprint konfigurācija un bezmaksas plāna ierobežojumi aprakstīti [Render izvietošanas rokasgrāmatā](docs/RENDER.md). Azure izvietošanas informācija pieejama [Azure rokasgrāmatā](docs/AZURE.md).
