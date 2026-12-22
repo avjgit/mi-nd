@@ -28,13 +28,7 @@ public class ActivitiesController(PulciniDbContext db) : ControllerBase
             .AsNoTracking()
             .Where(x => x.IsActive);
 
-        if (!string.IsNullOrWhiteSpace(search))
-        {
-            var term = search.Trim();
-            query = query.Where(x => x.Name.Contains(term) ||
-                                     (x.Teacher != null && x.Teacher.Contains(term)) ||
-                                     (x.Description != null && x.Description.Contains(term)));
-        }
+        query = ActivitySearch.ApplyTextSearch(query, search);
 
         if (!string.IsNullOrWhiteSpace(category))
             query = query.Where(x => x.Category.Name == category);

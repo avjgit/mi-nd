@@ -32,14 +32,7 @@ public static class ActivityTools
         if (!string.IsNullOrWhiteSpace(weekday) && !Weekdays.Contains(weekday.Trim(), StringComparer.OrdinalIgnoreCase))
             return Error("Nedēļas diena nav atpazīta. Izmanto latvisku dienas nosaukumu, piemēram, Otrdiena.");
 
-        var query = ActiveActivities(db);
-        if (!string.IsNullOrWhiteSpace(search))
-        {
-            var term = search.Trim();
-            query = query.Where(x => x.Name.Contains(term) ||
-                                     (x.Teacher != null && x.Teacher.Contains(term)) ||
-                                     (x.Description != null && x.Description.Contains(term)));
-        }
+        var query = ActivitySearch.ApplyTextSearch(ActiveActivities(db), search);
         if (!string.IsNullOrWhiteSpace(category))
             query = query.Where(x => x.Category.Name == category.Trim());
         if (age.HasValue)
