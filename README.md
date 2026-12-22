@@ -58,6 +58,8 @@ Lokālā datubāze: `PulciniRiga` ar SQL Server LocalDB instanci `MSSQLLocalDB`.
 
 Administratora konts tiek konfigurēts API vides noslēpumos — Entra ID un Azure portāls nav nepieciešams. Lokālās palaišanas un Azure CLI noslēpumu konfigurācijas norādes ir [Azure rokasgrāmatā](docs/AZURE.md#viena-administratora-konts).
 
-## Publicēšana Render vidē
+## Tehniskais apraksts un publicēšana
+
+Sistēmas arhitektūra, datu modelis, API, MCP rīki, drošība un pārbaudes ir aprakstītas [tehniskajā aprakstā](docs/TEHNISKAIS_APRAKSTS.md).
 
 Render izvietošanas instrukcijas, Blueprint konfigurācija un bezmaksas plāna ierobežojumi aprakstīti [Render izvietošanas rokasgrāmatā](docs/RENDER.md). Azure izvietošanas informācija pieejama [Azure rokasgrāmatā](docs/AZURE.md).
