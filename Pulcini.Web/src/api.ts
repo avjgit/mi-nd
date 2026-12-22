@@ -65,7 +65,7 @@ export type ActivityForm = {
   schedules: Schedule[]
 }
 
-const API_BASE_URL = (import.meta.env.VITE_API_URL ?? 'http://localhost:5257').replace(/\/+$/, '')
+const API_BASE_URL = (import.meta.env.VITE_API_URL ?? (import.meta.env.PROD ? window.location.origin : 'http://localhost:5257')).replace(/\/+$/, '')
 const API_URL = `${API_BASE_URL}/api`
 
 async function request<T>(path: string, options?: RequestInit, authenticated = false): Promise<T> {

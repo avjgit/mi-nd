@@ -1,0 +1,31 @@
+databases:
+  - name: pulcini-riga-db
+    databaseName: pulciniriga
+    user: pulcini
+    plan: free
+    region: frankfurt
+
+services:
+  - type: web
+    name: pulcini-riga
+    runtime: docker
+    plan: free
+    region: frankfurt
+    dockerfilePath: ./Pulcini.Api/Dockerfile
+    dockerContext: .
+    healthCheckPath: /healthz
+    envVars:
+      - key: ASPNETCORE_ENVIRONMENT
+        value: Production
+      - key: Database__Provider
+        value: PostgreSQL
+      - key: DATABASE_URL
+        fromDatabase:
+          name: pulcini-riga-db
+          property: connectionString
+      - key: Admin__Username
+        value: pulcini-admin
+      - key: Admin__Password
+        sync: false
+      - key: Admin__SigningKey
+        generateValue: true

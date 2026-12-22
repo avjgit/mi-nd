@@ -2,9 +2,8 @@
 
 ## Arhitektūra
 
-- React lietotne: Azure Static Web Apps
-- ASP.NET Core REST API un MCP serveris: Azure Container Apps
-- Dati: Azure SQL Database
+- React lietotne un ASP.NET Core REST API/MCP: viena Azure App Service tīmekļa lietotne (Windows Free F1)
+- Dati: Azure SQL Database Free serverless tier ar automātisku pauzi pie bezmaksas limita
 - Veselības pārbaude: `GET /healthz`
 - MCP transporta adrese: `/mcp`
 
@@ -31,34 +30,41 @@ $env:ADMIN_PASSWORD = $null
 
 Pēc tam F5/Development vide šīs vērtības ielādē automātiski. Lokālai `dotnet run` lietošanai tās var padot arī vides mainīgajos, piemēram, `Admin__Username`, `Admin__Password` un `Admin__SigningKey`.
 
-Azure Container Apps noslēpumus var iestatīt ar Azure CLI (aizstājiet vietturus ar izveidotās lietotnes un resursu grupas nosaukumiem):
+Azure App Service noslēpumus iestatiet ar Azure CLI. Pirms tam `PULCINI_SQL_CONNECTION_STRING` ielādējiet droši izveidotajā terminālī; SQL savienojuma virknē izmantojiet `Encrypt=True;TrustServerCertificate=False`:
 
 ```powershell
 $env:ADMIN_PASSWORD = Read-Host 'Administratora parole (vismaz 16 rakstzīmes)'
 $env:ADMIN_SIGNING_KEY = [Convert]::ToBase64String([Security.Cryptography.RandomNumberGenerator]::GetBytes(48))
-az containerapp secret set --name <APP-NAME> --resource-group <RESOURCE-GROUP> --secrets "admin-password=$env:ADMIN_PASSWORD" "admin-signing-key=$env:ADMIN_SIGNING_KEY"
-az containerapp update --name <APP-NAME> --resource-group <RESOURCE-GROUP> --set-env-vars "Admin__Username=pulcini-admin" "Admin__Password=secretref:admin-password" "Admin__SigningKey=secretref:admin-signing-key"
+$settings = @(
+  'ASPNETCORE_ENVIRONMENT=Production',
+  'Admin__Username=pulcini-admin',
+  "Admin__Password=$env:ADMIN_PASSWORD",
+  "Admin__SigningKey=$env:ADMIN_SIGNING_KEY",
+  "ConnectionStrings__PulciniDatabase=$env:PULCINI_SQL_CONNECTION_STRING"
+)
+az webapp config appsettings set --name <APP-NAME> --resource-group <RESOURCE-GROUP> --settings $settings --output none
+az webapp update --name <APP-NAME> --resource-group <RESOURCE-GROUP> --https-only true
 $env:ADMIN_PASSWORD = $null
 $env:ADMIN_SIGNING_KEY = $null
+$env:PULCINI_SQL_CONNECTION_STRING = $null
 ```
 
-Vispirms pārbaudiet, ka `az account show` rāda pareizo abonementu. Nelieciet īsto paroli komandā burtiski — izmantojiet vides mainīgo, lai parole nepaliktu komandrindas vēsturē. Ja parole vai parakstīšanas atslēga noplūst, nomainiet noslēpumu; parakstīšanas atslēgas maiņa anulē visas esošās pilnvaras.
+Vispirms pārbaudiet, ka `az account show` rāda pareizo abonementu. Nelieciet īsto paroli komandā burtiski vai Git repozitorijā. Ja parole vai parakstīšanas atslēga noplūst, nomainiet noslēpumu; parakstīšanas atslēgas maiņa anulē visas esošās pilnvaras.
 
 Šis ir viens koplietots konts bez atsevišķu administratoru identitātēm vai darbību audita. Nododiet to tikai uzticamam administratoram. Paroles nomaiņa liedz jaunus pieteikumus, bet jau izsniegtās pilnvaras paliek derīgas līdz to termiņa beigām; parakstīšanas atslēgas rotācija anulē tās uzreiz. Serveris vienmēr pārbauda pilnvaru — ar klienta pogu paslēpšanu vien nepietiek.
 
-## Pirms izvietošanas
+## Izvietošana ar Azure CLI
 
-1. Izveidojiet vai izvēlieties Azure abonementu un pārbaudiet pašreizējās cenas un bezmaksas piedāvājuma nosacījumus.
-2. Izveidojiet Azure SQL serveri un datubāzi. Izvēlieties reģionu un vismazāko piemēroto datubāzes līmeni.
-3. Atļaujiet savienojumu tikai no API izvietošanas tīkla vai lietojiet privātu savienojumu. Neatveriet SQL portu visam internetam.
-4. API resursā konfigurējiet `ConnectionStrings__PulciniDatabase` kā Azure SQL savienojuma virkni ar TLS, piemēram, ar `Encrypt=True;TrustServerCertificate=False`. Paroli glabājiet Azure resursa noslēpumos, nevis Git, React mainīgajos vai šajā dokumentā.
-5. Publicējiet API Docker konteineru ar `Pulcini.Api/Dockerfile`. Konteiners klausās 8080 portā.
-6. Azure Container App iespējojiet publisku HTTPS ingress uz portu 8080 un iestatiet `Cors__AllowedOrigins__0` uz precīzu Static Web Apps domēnu. API datubāzes un administratora noslēpumus konfigurējiet, kā aprakstīts iepriekš un sadaļā par noslēpumu pievienošanu ar Azure CLI.
-7. Pārbaudiet `https://<api-domēns>/healthz`, `https://<api-domēns>/api/activities?page=1&pageSize=1` un `https://<api-domēns>/mcp`.
-8. Izveidojiet Azure Static Web App no GitHub repozitorija. Build iestatījumos norādiet lietotnes mapi `Pulcini.Web`, izvades mapi `dist` un build mainīgo `VITE_API_URL`.
-9. Pievienojiet publicēto API domēnu MCP klientam kā `https://<api-domēns>/mcp`.
+Šī izvietošanas shēma izmanto atsevišķu resursu grupu North Europe reģionā, Windows App Service `F1` plānu un Azure SQL serverless datubāzes bezmaksas kvotu. Pārbaudiet aktīvo abonementu ar `az account show` un izmantojiet savam abonementam pieejamos bezmaksas limitus. Neizmainiet esošās, citām lietotnēm piederošās resursu grupas vai plānus.
 
-`VITE_API_URL` ir publiska pārlūka konfigurācija, nevis noslēpums. Nekad nelieciet tajā SQL savienojuma virkni vai paroles.
+1. Izveidojiet jaunu, tikai šai lietotnei paredzētu resursu grupu, SQL serveri un `GeneralPurpose` serverless datubāzi ar `--use-free-limit --free-limit-exhaustion-behavior AutoPause`. SQL administratora paroli ģenerējiet nejaušu un glabājiet ārpus repozitorija. Ja bezmaksas kvota šim abonementam nav pieejama, neizveidojiet parastu maksas datubāzi bez atsevišķa lēmuma.
+2. Izveidojiet jaunu Windows App Service plānu ar SKU `F1` un jaunu `.NET 10` tīmekļa lietotni; neizmantojiet jau esošos plānus.
+3. SQL Server ugunsmūrī pievienojiet tikai App Service tīmekļa lietotnes norādītās izejošās IP adreses. Neieslēdziet `0.0.0.0` noteikumu.
+4. Iestatiet noslēpumus ar iepriekš aprakstīto CLI komandu, ieslēdziet HTTPS-only un pārbaudiet, ka SQL datubāze ir ar `freeLimitExhaustionBehavior=AutoPause`.
+5. Salieciet React lietotni (`npm.cmd run build`), publicējiet API (`dotnet publish .\Pulcini.Api\Pulcini.Api.csproj -c Release -o <publish-mape>`), kopējiet `Pulcini.Web\dist` saturu uz publicētā API `wwwroot` un izveidojiet ZIP pakotni. Izvietojiet to ar `az webapp deploy`. API un vietne tiek apkalpoti no viena domēna; `VITE_API_URL` nav vajadzīgs.
+6. Pārbaudiet `https://<lietotne>.azurewebsites.net/healthz`, publisko katalogu, `https://<lietotne>.azurewebsites.net/mcp` un administratora pieteikšanos.
+
+`VITE_API_URL` ir publiska pārlūka konfigurācija, nevis noslēpums. Ja React un API publicēti kopā vienā App Service, mainīgais nav vajadzīgs. Nekad nelieciet nevienā `VITE_` mainīgajā SQL savienojuma virkni vai paroles.
 
 ## Datu inicializācija
 
@@ -66,6 +72,6 @@ Pirmajā API palaišanas reizē EF Core izveido tabulas un importē pulciņus no
 
 ## Izmaksas un drošība
 
-Azure cenas un bezmaksas kvotas mainās. Pirms resursu izveides pārbaudiet savam abonementam piemērojamos nosacījumus, izveidojiet budžeta brīdinājumu un pārbaudiet, vai datubāzes SKU automātiski nerada izdevumus ārpus plāna.
+Azure SQL Free tier pieļauj ierobežotu ikmēneša vCore-sekunžu, datu un rezerves kopiju kvotu. `AutoPause` režīmā datubāze apstājas, kad bezmaksas limits sasniegts; aplikācija tad uz laiku nevar piekļūt datiem, nevis turpina SQL patēriņu ārpus limita. App Service `F1` ir bez maksas, bet tam ir maza koplietota CPU kvota un nav SLA. Citas Azure komponentes var radīt izmaksas; pārbaudiet abonementa bezmaksas piedāvājuma nosacījumus un izveidoto resursu konfigurāciju.
 
 MCP rīki ir tikai lasāmi. Rakstīšanas API aizsargā konfigurētais administratora konts un API parakstīta 8 stundu bearer pilnvara. Pārbaudiet, ka anonīms `POST`/`PUT`/`DELETE` saņem `401`, nepareiza parole saņem `401`, derīga administratora sesija var veikt izmaiņas, bet publiski `GET` un MCP lasīšanas rīki darbojas bez pilnvaras.

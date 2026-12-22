@@ -71,9 +71,21 @@ builder.Services.AddRateLimiter(options =>
         }));
 });
 
+var databaseProvider = builder.Configuration["Database:Provider"] ?? "SqlServer";
+var databaseConnectionString = databaseProvider.Equals("PostgreSQL", StringComparison.OrdinalIgnoreCase)
+    ? GetPostgresConnectionString(builder.Configuration)
+    : builder.Configuration.GetConnectionString("PulciniDatabase") ??
+      "Server=(localdb)\\mssqllocaldb;Database=PulciniRiga;Trusted_Connection=True;TrustServerCertificate=True";
+
 builder.Services.AddDbContext<PulciniDbContext>(options =>
-    options.UseSqlServer(builder.Configuration.GetConnectionString("PulciniDatabase") ??
-        "Server=(localdb)\\mssqllocaldb;Database=PulciniRiga;Trusted_Connection=True;TrustServerCertificate=True"));
+{
+    if (databaseProvider.Equals("PostgreSQL", StringComparison.OrdinalIgnoreCase))
+        options.UseNpgsql(databaseConnectionString);
+    else if (databaseProvider.Equals("SqlServer", StringComparison.OrdinalIgnoreCase))
+        options.UseSqlServer(databaseConnectionString);
+    else
+        throw new InvalidOperationException($"Unsupported database provider '{databaseProvider}'.");
+});
 
 builder.Services.AddMcpServer()
     .WithHttpTransport(options => options.Stateless = true)
@@ -98,6 +110,8 @@ if (app.Environment.IsDevelopment())
     app.UseSwaggerUI();
 }
 
+app.UseDefaultFiles();
+app.UseStaticFiles();
 app.UseRouting();
 app.UseCors("PulciniWeb");
 app.UseRateLimiter();
@@ -113,6 +127,7 @@ app.MapGet("/healthz", async (PulciniDbContext db, CancellationToken cancellatio
     await db.Database.CanConnectAsync(cancellationToken)
         ? Results.Ok(new { status = "ok" })
         : Results.StatusCode(StatusCodes.Status503ServiceUnavailable));
+app.MapFallbackToFile("index.html");
 
 using (var scope = app.Services.CreateScope())
 {
@@ -121,3 +136,28 @@ using (var scope = app.Services.CreateScope())
 }
 
 app.Run();
+
+static string GetPostgresConnectionString(IConfiguration configuration)
+{
+    var connectionString = configuration.GetConnectionString("PulciniDatabase") ??
+        configuration["DATABASE_URL"] ??
+        throw new InvalidOperationException("Configure ConnectionStrings:PulciniDatabase or DATABASE_URL for PostgreSQL.");
+
+    if (!Uri.TryCreate(connectionString, UriKind.Absolute, out var databaseUri) ||
+        (databaseUri.Scheme != "postgres" && databaseUri.Scheme != "postgresql"))
+        return connectionString;
+
+    var credentials = databaseUri.UserInfo.Split(':', 2);
+    if (credentials.Length != 2 || string.IsNullOrWhiteSpace(databaseUri.AbsolutePath.Trim('/')))
+        throw new InvalidOperationException("DATABASE_URL must include a PostgreSQL database name and credentials.");
+
+    return new Npgsql.NpgsqlConnectionStringBuilder
+    {
+        Host = databaseUri.Host,
+        Port = databaseUri.Port > 0 ? databaseUri.Port : 5432,
+        Database = Uri.UnescapeDataString(databaseUri.AbsolutePath.Trim('/')),
+        Username = Uri.UnescapeDataString(credentials[0]),
+        Password = Uri.UnescapeDataString(credentials[1]),
+        SslMode = Npgsql.SslMode.Require,
+    }.ConnectionString;
+}
