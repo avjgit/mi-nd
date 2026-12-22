@@ -1,3 +1,4 @@
+using Microsoft.AspNetCore.Authorization;
 using Microsoft.AspNetCore.Mvc;
 using Microsoft.EntityFrameworkCore;
 using Pulcini.Api.Data;
@@ -78,6 +79,7 @@ public class ActivitiesController(PulciniDbContext db) : ControllerBase
     }
 
     [HttpPost]
+    [Authorize(Policy = "ActivityEditors")]
     public async Task<ActionResult<ActivityResponse>> Create(ActivityRequest request)
     {
         var validation = await ValidateRequestAsync(request);
@@ -94,6 +96,7 @@ public class ActivitiesController(PulciniDbContext db) : ControllerBase
     }
 
     [HttpPut("{id:int}")]
+    [Authorize(Policy = "ActivityEditors")]
     public async Task<ActionResult<ActivityResponse>> Update(int id, ActivityRequest request)
     {
         if (id < 1) return BadValidation("Pulciņa identifikatoram jābūt pozitīvam skaitlim.");
@@ -141,6 +144,7 @@ public class ActivitiesController(PulciniDbContext db) : ControllerBase
     }
 
     [HttpDelete("{id:int}")]
+    [Authorize(Policy = "ActivityEditors")]
     public async Task<IActionResult> Delete(int id)
     {
         var activity = await db.Activities.FirstOrDefaultAsync(x => x.Id == id);

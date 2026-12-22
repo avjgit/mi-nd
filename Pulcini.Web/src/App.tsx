@@ -1,14 +1,69 @@
 import { useEffect, useState } from 'react'
-import type { FormEvent } from 'react'
+import type { FormEvent, ReactNode } from 'react'
 import { Link, Navigate, Route, Routes, useNavigate, useParams, useSearchParams } from 'react-router-dom'
 import { createActivity, deleteActivity, getActivity, getActivities, getCategories, getInstitutions, updateActivity } from './api'
+import { useAuth } from './useAuth'
 import type { Activity, ActivityForm, Institution } from './api'
 import './App.css'
 
 const weekdays = ['Pirmdiena', 'Otrdiena', 'Trešdiena', 'Ceturtdiena', 'Piektdiena', 'Sestdiena']
 
 function Layout() {
-  return <div className="app-shell"><header className="topbar"><Link className="brand" to="/"><span className="brand-mark">P</span><span>Pulciņi Rīgā</span></Link><Link className="primary-button" to="/pievienot">+ Pievienot pulciņu</Link></header><Routes><Route path="/" element={<Catalogue />} /><Route path="/pulcins/:id" element={<ActivityDetails />} /><Route path="/pievienot" element={<ActivityFormPage />} /><Route path="/rediget/:id" element={<ActivityFormPage />} /><Route path="*" element={<Navigate to="/" replace />} /></Routes></div>
+  const auth = useAuth()
+  return <div className="app-shell">
+    <header className="topbar">
+      <Link className="brand" to="/"><span className="brand-mark">P</span><span>Pulciņi Rīgā</span></Link>
+      <div style={{ display: 'flex', alignItems: 'center', gap: 10 }}>
+        {auth.isAdmin
+          ? <><span>Administrators: {auth.username}</span><button className="secondary-button" onClick={auth.signOut}>Izrakstīties</button><Link className="primary-button" to="/pievienot">+ Pievienot pulciņu</Link></>
+          : <Link className="secondary-button" to="/admin">Administratora pieteikšanās</Link>}
+      </div>
+    </header>
+    {auth.error && <div className="alert error" role="alert" style={{ width: 'min(1180px, calc(100% - 48px))', margin: '12px auto' }}>{auth.error}</div>}
+    <Routes>
+      <Route path="/" element={<Catalogue />} />
+      <Route path="/pulcins/:id" element={<ActivityDetails />} />
+      <Route path="/admin" element={<AdminLoginPage />} />
+      <Route path="/pievienot" element={<AdminOnly><ActivityFormPage /></AdminOnly>} />
+      <Route path="/rediget/:id" element={<AdminOnly><ActivityFormPage /></AdminOnly>} />
+      <Route path="*" element={<Navigate to="/" replace />} />
+    </Routes>
+  </div>
+}
+
+function AdminLoginPage() {
+  const auth = useAuth()
+  const navigate = useNavigate()
+  const [username, setUsername] = useState('')
+  const [password, setPassword] = useState('')
+  const submit = async (event: FormEvent) => {
+    event.preventDefault()
+    if (await auth.signIn(username, password)) navigate('/')
+  }
+
+  return <main className="main-content">
+    <Link className="back-link" to="/">← Atpakaļ uz sarakstu</Link>
+    <form className="form-card" onSubmit={submit} style={{ maxWidth: 480, margin: '0 auto' }}>
+      <h1>Administratora pieteikšanās</h1>
+      <p>Administratora piekļuvi nodrošina lietotājvārds un parole.</p>
+      {auth.error && <div className="alert error" role="alert">{auth.error}</div>}
+      <div className="form-grid" style={{ gridTemplateColumns: '1fr' }}>
+        <label>Lietotājvārds<input autoComplete="username" required maxLength={100} value={username} onChange={(event) => setUsername(event.target.value)} /></label>
+        <label>Parole<input type="password" autoComplete="current-password" required maxLength={256} value={password} onChange={(event) => setPassword(event.target.value)} /></label>
+      </div>
+      <div className="form-actions"><button className="primary-button" type="submit">Pieteikties</button></div>
+    </form>
+  </main>
+}
+
+function AdminOnly({ children }: { children: ReactNode }) {
+  const auth = useAuth()
+  if (auth.isAdmin) return children
+  return <main className="main-content"><section className="empty-state">
+    <h1>Šī darbība paredzēta administratoram</h1>
+    <p>Lai pievienotu vai mainītu pulciņus, piesakieties administratora kontā.</p>
+    <Link className="primary-button" to="/admin">Pieteikties</Link>
+  </section></main>
 }
 
 function Catalogue() {
@@ -31,12 +86,20 @@ function ActivityCard({ activity }: { activity: Activity }) {
 }
 
 function ActivityDetails() {
-  const { id } = useParams(); const navigate = useNavigate(); const [activity, setActivity] = useState<Activity | null>(null); const [error, setError] = useState('')
+  const { id } = useParams(); const navigate = useNavigate(); const auth = useAuth(); const [activity, setActivity] = useState<Activity | null>(null); const [error, setError] = useState('')
   useEffect(() => { getActivity(Number(id)).then(setActivity).catch((e) => setError(e.message)) }, [id])
-  const remove = async () => { if (!window.confirm('Vai tiešām dzēst šo pulciņu?')) return; await deleteActivity(Number(id)); navigate('/') }
+  const remove = async () => {
+    if (!window.confirm('Vai tiešām deaktivizēt šo pulciņu?')) return
+    try {
+      await deleteActivity(Number(id))
+      navigate('/')
+    } catch (cause) {
+      setError(cause instanceof Error ? cause.message : 'Pulciņu neizdevās deaktivizēt.')
+    }
+  }
   if (error) return <main className="main-content"><div className="alert error">{error}</div></main>
   if (!activity) return <main className="main-content"><div className="loading">Ielādē informāciju…</div></main>
-  return <main className="main-content"><Link className="back-link" to="/">← Atpakaļ uz sarakstu</Link><article className="detail-card"><div className="detail-header"><div><span className="category-pill">{translateCategory(activity.category)}</span><h1>{activity.name}</h1>{activity.groupName && <p className="detail-group">{activity.groupName}</p>}</div><div className="detail-actions"><Link className="secondary-button" to={`/rediget/${activity.id}`}>Rediģēt</Link><button className="danger-button" onClick={remove}>Dzēst</button></div></div><div className="detail-grid"><section><h2>Informācija</h2><dl><dt>Iestāde</dt><dd>{activity.institution.name}</dd><dt>Adrese</dt><dd>{activity.institution.address}</dd>{activity.room && <><dt>Telpa</dt><dd>{activity.room}</dd></>}{activity.teacher && <><dt>Pedagogs</dt><dd>{activity.teacher}</dd></>}<dt>Vecums</dt><dd>{ageRange(activity.minimumAge, activity.maximumAge)}</dd><dt>Maksa</dt><dd>{activity.price == null ? 'Nav norādīta' : `${activity.price} €${activity.pricePeriod ? ` / ${activity.pricePeriod}` : ''}`}</dd>{activity.contact && <><dt>Kontakti</dt><dd>{activity.contact}</dd></>}</dl></section><section><h2>Grafiks</h2>{activity.schedules.length > 0 ? <div className="schedule-list">{activity.schedules.map((schedule, index) => <div key={index}><strong>{schedule.weekday}</strong><span>{schedule.startTime}–{schedule.endTime}</span></div>)}</div> : <p>Grafiks nav norādīts.</p>}</section></div><footer className="source-footer"><span>Pārbaudīts: {activity.verifiedAt}</span>{activity.sourceUrl && <a href={activity.sourceUrl} target="_blank" rel="noreferrer">Skatīt avotu ↗</a>}</footer></article></main>
+  return <main className="main-content"><Link className="back-link" to="/">← Atpakaļ uz sarakstu</Link><article className="detail-card"><div className="detail-header"><div><span className="category-pill">{translateCategory(activity.category)}</span><h1>{activity.name}</h1>{activity.groupName && <p className="detail-group">{activity.groupName}</p>}</div>{auth.isAdmin && <div className="detail-actions"><Link className="secondary-button" to={`/rediget/${activity.id}`}>Rediģēt</Link><button className="danger-button" onClick={() => void remove()}>Deaktivizēt</button></div>}</div><div className="detail-grid"><section><h2>Informācija</h2><dl><dt>Iestāde</dt><dd>{activity.institution.name}</dd><dt>Adrese</dt><dd>{activity.institution.address}</dd>{activity.room && <><dt>Telpa</dt><dd>{activity.room}</dd></>}{activity.teacher && <><dt>Pedagogs</dt><dd>{activity.teacher}</dd></>}<dt>Vecums</dt><dd>{ageRange(activity.minimumAge, activity.maximumAge)}</dd><dt>Maksa</dt><dd>{activity.price == null ? 'Nav norādīta' : `${activity.price} €${activity.pricePeriod ? ` / ${activity.pricePeriod}` : ''}`}</dd>{activity.contact && <><dt>Kontakti</dt><dd>{activity.contact}</dd></>}</dl></section><section><h2>Grafiks</h2>{activity.schedules.length > 0 ? <div className="schedule-list">{activity.schedules.map((schedule, index) => <div key={index}><strong>{schedule.weekday}</strong><span>{schedule.startTime}–{schedule.endTime}</span></div>)}</div> : <p>Grafiks nav norādīts.</p>}</section></div><footer className="source-footer"><span>Pārbaudīts: {activity.verifiedAt}</span>{activity.sourceUrl && <a href={activity.sourceUrl} target="_blank" rel="noreferrer">Skatīt avotu ↗</a>}</footer></article></main>
 }
 
 function ActivityFormPage() {

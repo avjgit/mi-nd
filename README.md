@@ -49,12 +49,14 @@ Tīmekļa lietotne: `http://localhost:5173`
 - Meklēšana pēc nosaukuma
 - Filtri pēc kategorijas, vecuma un nedēļas dienas
 - Pulciņa detalizēts skats
-- Pulciņu pievienošana, rediģēšana un deaktivizēšana
+- Pulciņu pievienošana, rediģēšana un deaktivizēšana (ar administratora kontu)
 - Nodarbību grafika pārvaldība
 - SQL Server LocalDB datu glabāšana lokālajā izstrādes vidē
 - Sākotnējie dati no RJTC pulciņu saraksta Bauskas ielā 88
 
 Lokālā datubāze: `PulciniRiga` ar SQL Server LocalDB instanci `MSSQLLocalDB`.
+
+Administratora konts tiek konfigurēts API vides noslēpumos — Entra ID un Azure portāls nav nepieciešams. Lokālās palaišanas un Azure CLI noslēpumu konfigurācijas norādes ir [Azure rokasgrāmatā](docs/AZURE.md#viena-administratora-konts).
 
 ## Publicēšana Azure vidē
 
