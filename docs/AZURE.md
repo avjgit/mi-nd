@@ -14,14 +14,22 @@ Entra ID nav vajadzīgs. Publiskā kataloga un MCP lasīšana paliek atvērta; `
 
 Izvēlieties garu, unikālu administratora paroli (vismaz 16 nejaušas rakstzīmes) un nejaušu parakstīšanas atslēgu vismaz 32 baitus garu. Nekad nelieciet tās Git, `.env` failā, kas nav ignorēts, vai `VITE_` mainīgajos. Pārlūks glabā piekļuves pilnvaru tikai atmiņā; pēc lapas pārlādes administratoram jāpiesakās atkārtoti.
 
-Lokālai palaišanai PowerShell terminālī iestatiet vides mainīgos (ievadiet savu paroli, nevis dokumentā):
+Lokālajai izstrādei un palaišanai ar Visual Studio F5 glabājiet akreditācijas datus .NET User Secrets, kas atrodas ārpus repozitorija. Ja projektam tie vēl nav inicializēti, izpildiet `dotnet user-secrets init --project .\Pulcini.Api\Pulcini.Api.csproj`. Tad PowerShell terminālī iestatiet lietotājvārdu, paroli un nejaušu parakstīšanas atslēgu:
 
 ```powershell
-$env:Admin__Username = 'pulcini-admin'
-$env:Admin__Password = Read-Host 'Administratora parole'
-$env:Admin__SigningKey = [Convert]::ToBase64String([Security.Cryptography.RandomNumberGenerator]::GetBytes(48))
-dotnet run --launch-profile http --project .\Pulcini.Api\Pulcini.Api.csproj
+$env:ADMIN_PASSWORD = Read-Host 'Administratora parole'
+$random = [Security.Cryptography.RandomNumberGenerator]::Create()
+$bytes = New-Object byte[] 48
+$random.GetBytes($bytes)
+$random.Dispose()
+$signingKey = [Convert]::ToBase64String($bytes)
+dotnet user-secrets set 'Admin:Username' 'pulcini-admin' --project .\Pulcini.Api\Pulcini.Api.csproj
+dotnet user-secrets set 'Admin:Password' $env:ADMIN_PASSWORD --project .\Pulcini.Api\Pulcini.Api.csproj
+dotnet user-secrets set 'Admin:SigningKey' $signingKey --project .\Pulcini.Api\Pulcini.Api.csproj
+$env:ADMIN_PASSWORD = $null
 ```
+
+Pēc tam F5/Development vide šīs vērtības ielādē automātiski. Lokālai `dotnet run` lietošanai tās var padot arī vides mainīgajos, piemēram, `Admin__Username`, `Admin__Password` un `Admin__SigningKey`.
 
 Azure Container Apps noslēpumus var iestatīt ar Azure CLI (aizstājiet vietturus ar izveidotās lietotnes un resursu grupas nosaukumiem):
 
